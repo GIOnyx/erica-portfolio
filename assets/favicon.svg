@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="rbg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#688eff"/>
-      <stop offset="50%" stop-color="#355be0"/>
-      <stop offset="100%" stop-color="#f6c760"/>
-    </linearGradient>
+    <clipPath id="f"><rect width="64" height="64" rx="14"/></clipPath>
+    <pattern id="d" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1.05" fill="#FF6B4A" fill-opacity="0.28"/>
+    </pattern>
   </defs>
-  <rect width="64" height="64" rx="16" fill="#050811"/>
-  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="url(#rbg)" stroke-width="2.5"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#f8fafc" font-family="Poppins, Segoe UI, sans-serif" font-weight="700" font-size="24" letter-spacing="1">ED</text>
+  <g clip-path="url(#f)">
+    <rect width="64" height="64" fill="#0B0D12"/>
+    <rect width="64" height="64" fill="url(#d)"/>
+  </g>
+  <path d="M10 18H26M10 32H23M10 46H26M10 18V46" stroke="#FF6B4A" stroke-width="5.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M36 18H43C49.075 18 54 22.925 54 29V35C54 41.075 49.075 46 43 46H36V18Z" stroke="#FF6B4A" stroke-width="5.2" stroke-linecap="square" stroke-linejoin="miter"/>
 </svg>

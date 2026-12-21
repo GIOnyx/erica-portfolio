@@ -1,72 +1,73 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-accent="gold">
+<html lang="en" data-theme="dark" data-accent="ember" data-lens="uiux">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Erica Y. Dabalos — QA, UI/UX &amp; Full-Stack Portfolio</title>
-  <meta name="description" content="Interactive executive portfolio of Erica Y. Dabalos — 4th-Year BS Information Technology student specializing in Quality Assurance, UI/UX Design, and Full-Stack Development." />
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <title>Erica Y. Dabalos, QA, UI/UX and Full-Stack Portfolio</title>
+  <meta name="description" content="Interactive studio portfolio of Erica Y. Dabalos, 4th-Year BS Information Technology student specializing in Quality Assurance, UI/UX Design, and Full-Stack Development." />
+  <link rel="icon" id="siteFavicon" type="image/svg+xml" href="assets/logo-ember.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
   <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
   <script src="js/theme.js"></script>
 </head>
 <body>
-  <!-- Preloader -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-inner">
-      <div class="preloader-monogram">
-        <span class="preloader-ring"></span>
-        <span class="preloader-letters">ED</span>
-      </div>
-      <div class="preloader-meta">
-        <span class="preloader-label">ERICA Y. DABALOS</span>
-        <span class="preloader-count" id="preloaderCount">0%</span>
-      </div>
-      <div class="preloader-track">
-        <div class="preloader-bar" id="preloaderBar"></div>
-      </div>
-    </div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Tactile Studio Grain (Zero AI radial glow gradients) -->
+  <div class="studio-grain" aria-hidden="true"></div>
+
+  <!-- Live Screen-Reader Announcer -->
+  <div id="liveStatus" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Non-blocking compatibility hooks -->
+  <div id="preloader" hidden aria-hidden="true">
+    <span id="preloaderCount">100%</span>
+    <span id="preloaderBar"></span>
   </div>
 
-  <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Sticky Navigation Header -->
+  <!-- Clean Architectural Top Navigation Bar -->
   <header class="site-header" id="header">
-    <div class="header-inner">
+    <div class="container header-inner">
+      <a href="#hero" class="site-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <img id="siteLogoImg" src="assets/logo-ember.svg" alt="" width="38" height="38" />
+        </span>
+        <span class="brand-name">Erica Dabalos</span>
+      </a>
+
       <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="#projects" class="nav-link">Work</a>
         <a href="#about" class="nav-link">About</a>
-        <a href="#services" class="nav-link">Expertise</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#journey" class="nav-link">Journey</a>
-        <a href="#certificates" class="nav-link">Certificates</a>
         <a href="#skills" class="nav-link">Skills</a>
+        <a href="#certificates" class="nav-link">Credentials</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
       <div class="header-actions">
+        <div class="header-themes" role="group" aria-label="Color theme switcher">
+          <button type="button" class="aura-dot aura-dot--sm aura-dot--ember is-active" data-set-aura="0" aria-pressed="true" aria-label="Ember dark theme" title="Ember (Dark)"></button>
+          <button type="button" class="aura-dot aura-dot--sm aura-dot--parchment" data-set-aura="1" aria-pressed="false" aria-label="Parchment warm light theme" title="Parchment (Light)"></button>
+          <button type="button" class="aura-dot aura-dot--sm aura-dot--matcha" data-set-aura="2" aria-pressed="false" aria-label="Matcha black and green theme" title="Matcha (Black &amp; Green)"></button>
+          <button type="button" class="aura-dot aura-dot--sm aura-dot--cobalt" data-set-aura="3" aria-pressed="false" aria-label="Cobalt light theme" title="Cobalt (Light)"></button>
+        </div>
+
         <button class="cmd-trigger" id="cmdTrigger" type="button" aria-label="Open interactive command menu" title="Quick Actions (Ctrl + K)">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <span class="cmd-trigger-label">Quick Explore</span>
           <kbd class="cmd-kbd">Ctrl K</kbd>
         </button>
 
-        <a href="assets/Erica-Dabalos-Resume.pdf" download="Erica-Dabalos-Resume.pdf" class="btn btn-outline btn-sm header-cv magnetic">
-          <span>Download CV</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-        </a>
+        <a href="assets/Erica-Dabalos-Resume.pdf" download="Erica-Dabalos-Resume.pdf" class="btn btn--quiet header-cv">Resume</a>
 
         <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
-          <span></span>
           <span></span>
           <span></span>
         </button>
@@ -74,320 +75,561 @@
     </div>
   </header>
 
-  <!-- Full-Screen Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Mobile Navigation">
     <div class="mobile-menu-inner">
-      <nav class="mobile-nav" aria-label="Mobile Navigation">
-        <a href="#about" class="mobile-link"><span>01</span>About</a>
-        <a href="#services" class="mobile-link"><span>02</span>Expertise</a>
-        <a href="#projects" class="mobile-link"><span>03</span>Projects</a>
-        <a href="#journey" class="mobile-link"><span>04</span>Journey</a>
-        <a href="#certificates" class="mobile-link"><span>05</span>Certificates</a>
-        <a href="#skills" class="mobile-link"><span>06</span>Skills</a>
-        <a href="#contact" class="mobile-link"><span>07</span>Contact</a>
+      <nav class="mobile-nav" aria-label="Mobile Navigation Links">
+        <a href="#projects" class="mobile-link"><span class="num">01</span>Work &amp; QA Suites</a>
+        <a href="#about" class="mobile-link"><span class="num">02</span>Craft &amp; Skills</a>
+        <a href="#services" class="mobile-link"><span class="num">03</span>Expertise</a>
+        <a href="#certificates" class="mobile-link"><span class="num">04</span>Credentials</a>
+        <a href="#skills" class="mobile-link"><span class="num">05</span>Skill Workbench</a>
+        <a href="#journey" class="mobile-link"><span class="num">06</span>Journey</a>
+        <a href="#contact" class="mobile-link"><span class="num">07</span>Contact</a>
       </nav>
       <div class="mobile-menu-footer">
-        <a href="assets/Erica-Dabalos-Resume.pdf" download="Erica-Dabalos-Resume.pdf" class="btn btn-primary">Download Resume (PDF)</a>
+        <a href="assets/Erica-Dabalos-Resume.pdf" download="Erica-Dabalos-Resume.pdf" class="btn btn--primary">Download Resume (PDF)</a>
       </div>
     </div>
   </div>
 
-  <main>
-    <!-- HERO SECTION -->
-    <section class="hero" id="hero">
-      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
-      <div class="hero-glow hero-glow--1" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow--2" aria-hidden="true"></div>
+  <main id="main-content" tabindex="-1">
+    <!-- CHAPTER 01 · DIAGONAL SPLIT HERO + FEATURE RIBBON -->
+    <section class="hero-split-section" id="hero">
+      <canvas id="heroCanvas" hidden aria-hidden="true"></canvas>
 
-      <div class="container hero-layout">
-        <!-- Hero Copy -->
-        <div class="hero-copy">
-          <div class="eyebrow-pill hero-fade d-1">
-            <span class="status-beacon" aria-hidden="true"></span>
-            <span>Open for Quality Assurance Internships</span>
-          </div>
+      <div class="hero-split">
+        <!-- Left Diagonal Half: Crisp Identity & Tactile Social Tiles -->
+        <div class="hero-split-left">
+          <div class="hero-left-inner">
+            <div class="lens-badge lens-badge--qa"><span class="qa-dot" aria-hidden="true"></span>WCAG AA · Focus &amp; Contrast Pass</div>
+            <div class="lens-badge lens-badge--dev">HTML5 / CSS Polygon Split / Vanilla ES6</div>
 
-          <h1 class="hero-title hero-fade d-2">
-            <span class="hero-greeting">Hello, I’m</span>
-            <span class="hero-name">Erica Y. <span class="text-royal">Dabalos</span></span>
-          </h1>
+            <div class="hero-status">
+              <span class="status-pill">Open for QA Internships</span>
+              <span class="status-loc num">Cebu, Philippines</span>
+            </div>
 
-          <div class="hero-role hero-fade d-3">
-            <span class="role-prefix">Specializing in</span>
-            <span class="role-typed" id="typed">Quality Assurance</span><span class="caret" aria-hidden="true"></span>
-          </div>
+            <p class="hero-hi">Hi, I am</p>
+            <h1 class="hero-title">Erica Y. Dabalos</h1>
+            <p class="hero-role-line">
+              <span class="role-typed" id="typed">Quality Assurance</span> / UI/UX &amp; Full-Stack
+            </p>
 
-          <p class="hero-lead hero-fade d-4">
-            4th-Year BS Information Technology scholar at CIT–University crafting
-            <strong>high-reliability software</strong>, <strong>refined digital interfaces</strong>,
-            and <strong>rigorous QA &amp; system documentation</strong>—recognized internationally
-            at <strong>ICDTE 2026 in Okayama, Japan</strong>.
-          </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn--primary" data-magnetic>Explore Selected Work</a>
+              <a href="#contact" class="btn btn--quiet">Let’s Connect</a>
+            </div>
 
-          <div class="hero-cta hero-fade d-5">
-            <a href="#projects" class="btn btn-primary magnetic">
-              <span>Explore Selected Work</span>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-            <a href="#contact" class="btn btn-glass magnetic">
-              <span>Let’s Connect</span>
-            </a>
-          </div>
-
-          <div class="hero-socials hero-fade d-6">
-            <a href="https://github.com/ericadabalos" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.7 5.38-5.27 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
-              </svg>
-              <span>GitHub</span>
-            </a>
-            <a href="https://www.linkedin.com/in/erica-dabalos-ab178a40b/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
-              </svg>
-              <span>LinkedIn</span>
-            </a>
-            <a href="mailto:dabaloserica02@gmail.com" class="social-pill" aria-label="Send Email">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-              <span>Email</span>
-            </a>
+            <div class="hero-icon-tiles">
+              <a href="mailto:dabaloserica02@gmail.com" class="icon-square" aria-label="Email Erica" title="Email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path></svg>
+              </a>
+              <a href="https://github.com/ericadabalos" target="_blank" rel="noopener noreferrer" class="icon-square" aria-label="GitHub Profile" title="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.7 5.38-5.27 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/erica-dabalos-ab178a40b/" target="_blank" rel="noopener noreferrer" class="icon-square" aria-label="LinkedIn Profile" title="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Multi-Layered Decorative & Interactive Portrait Stage (Default: Royal Blue & Gold) -->
-        <div class="portrait-stage hero-fade d-3" id="portrait" data-aura="gold">
-          <!-- Ambient Halo & Architectural Dot Patterns -->
-          <div class="portrait-glow" aria-hidden="true"></div>
-          <div class="portrait-dots" aria-hidden="true"></div>
-          <div class="portrait-dots portrait-dots--bl" aria-hidden="true"></div>
-
-          <!-- Dual Counter-Rotating Orbital Rings + Glowing Gem Nodes -->
-          <div class="portrait-orbit portrait-orbit--1" aria-hidden="true">
-            <span class="orbit-dot orbit-dot--1"></span>
-            <span class="orbit-dot orbit-dot--2"></span>
-          </div>
-          <div class="portrait-orbit portrait-orbit--2" aria-hidden="true">
-            <span class="orbit-dot orbit-dot--3"></span>
-            <span class="orbit-dot orbit-dot--4"></span>
+        <!-- Right Diagonal Half: Bold Dark Portrait Stage with Light Ripple -->
+        <div class="hero-split-right" id="portrait" data-aura="ember" data-tilt>
+          <div class="portrait-frame portrait-frame--split" id="portraitFrame" title="Hover for light ripple · Click portrait or press T to switch theme">
+            <canvas id="portraitCanvas" hidden aria-hidden="true"></canvas>
+            <div class="portrait-sheen" aria-hidden="true"></div>
+            <img
+              src="assets/profile-cutout.png"
+              alt="Portrait of Erica Y. Dabalos"
+              class="portrait-photo portrait-photo--split"
+              width="600"
+              height="750"
+              fetchpriority="high"
+            />
           </div>
 
-          <!-- Dual Symmetrical Offset Geometric Frames -->
-          <div class="portrait-square portrait-square--alt" aria-hidden="true"></div>
-          <div class="portrait-square" aria-hidden="true"></div>
-
-          <!-- Visual Aura Color-Changer Swatch Dock (No Popup Messages, Pure Visual Color Dots) -->
-          <div class="portrait-aura-dock" aria-label="Portrait aura color switcher">
-            <button type="button" class="aura-dot aura-dot--gold is-active" data-set-aura="0" aria-label="Royal Blue and Gold Aura"></button>
-            <button type="button" class="aura-dot aura-dot--royal" data-set-aura="1" aria-label="Royal Sapphire Aura"></button>
-            <button type="button" class="aura-dot aura-dot--cobalt" data-set-aura="2" aria-label="Electric Cobalt Aura"></button>
-            <button type="button" class="aura-dot aura-dot--emerald" data-set-aura="3" aria-label="Emerald Accent Aura"></button>
+          <div class="portrait-hint">
+            <span id="paletteActiveName">Ember</span> · Click portrait or press T
           </div>
+        </div>
+      </div>
 
-          <!-- Main 3D Tilt Interactive Portrait Frame -->
-          <div
-            class="portrait-frame"
-            id="portraitFrame"
-            tabindex="0"
-            role="button"
-            aria-label="Interactive portrait of Erica Y. Dabalos — hover for interactive aura, click to switch lighting color"
-          >
-            <span class="portrait-corner portrait-corner--tl" aria-hidden="true"></span>
-            <span class="portrait-corner portrait-corner--tr" aria-hidden="true"></span>
-            <span class="portrait-corner portrait-corner--bl" aria-hidden="true"></span>
-            <span class="portrait-corner portrait-corner--br" aria-hidden="true"></span>
-
-            <div class="portrait-inner">
-              <!-- Deep Royal-Obsidian Studio Backdrop + Interactive Stardust & Cursor Rim-Light -->
-              <div class="portrait-studio-bg" aria-hidden="true"></div>
-              <div class="portrait-rimlight" aria-hidden="true"></div>
-              <canvas class="portrait-canvas" id="portraitCanvas" aria-hidden="true"></canvas>
-              <div class="portrait-cybergrid" aria-hidden="true"></div>
-              <div class="portrait-ring-halo" aria-hidden="true"></div>
-              <div class="portrait-ring-halo portrait-ring-halo--inner" aria-hidden="true"></div>
-
-              <!-- Transparent Cutout Portrait Photo -->
-              <img
-                src="assets/profile-cutout.png"
-                alt="Portrait of Erica Y. Dabalos"
-                class="portrait-photo"
-              />
-
-              <!-- Holographic Light Sweep & Bottom Vignette -->
-              <div class="portrait-scanbeam" aria-hidden="true"></div>
-              <div class="portrait-shine" aria-hidden="true"></div>
-              <div class="portrait-bottom-fade" aria-hidden="true"></div>
-
-              <!-- Clean Engraved Nameplate -->
-              <div class="portrait-tag">
-                <div class="portrait-tag-info">
-                  <span class="portrait-tag-name">Erica Y. Dabalos</span>
-                  <span class="portrait-tag-sub">BSIT · CIT–University</span>
-                </div>
-                <span class="portrait-verified" aria-hidden="true">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                </span>
-              </div>
+      <!-- Full-Width Contrasting Feature Ribbon (Inspired by Reference 1 Bottom Band) -->
+      <div class="hero-ribbon">
+        <div class="container hero-ribbon-inner">
+          <div class="ribbon-copy">
+            <h2 class="ribbon-heading">ICDTE 2026 Best Presenter, Okayama Japan</h2>
+            <p class="ribbon-text">
+              4th-Year BS Information Technology scholar at Cebu Institute of Technology University crafting high-reliability software, refined UI/UX interfaces, and rigorous QA documentation, honored internationally for Elementopia.
+            </p>
+            <div class="ribbon-links">
+              <a href="#certificates" class="ribbon-more">Read more</a>
+              <span class="ribbon-stats num">
+                <a href="#projects"><strong data-count="4" data-suffix="">4</strong> Live Apps</a>
+                <a href="#certificates"><strong data-count="11" data-suffix="">11</strong> Credentials</a>
+                <a href="#skills"><strong data-count="100" data-suffix="+">100+</strong> Training Hrs</a>
+              </span>
             </div>
           </div>
+          <div class="ribbon-watermark" aria-hidden="true">ED</div>
         </div>
       </div>
     </section>
 
-    <!-- 01 · ABOUT & STATS -->
-    <section class="section" id="about">
+    <!-- CHAPTER 02 · WORK (Interactive Tabbed Project Spotlight Stage) -->
+    <section class="section" id="projects">
       <div class="container">
-        <div class="section-head" data-reveal="up">
-          <span class="section-tag">01 — PROFILE &amp; EDUCATION</span>
-          <h2 class="section-title">Precision in Testing. <span class="text-royal">Elegance in Design.</span></h2>
-          <p class="section-sub">
-            Bridging intuitive user experiences with resilient software engineering and structured quality assurance.
-          </p>
+        <div class="section-head">
+          <h2 class="section-title">Selected projects</h2>
+          <p class="section-sub">Switch between deployed projects to preview each live interface, test its interactive widget, and run its QA suite.</p>
         </div>
 
-        <div class="about-grid">
-          <article class="glass-card about-story" data-spotlight data-reveal="left">
-            <div class="about-tabs" role="tablist" aria-label="Profile perspectives">
-              <button class="about-tab is-active" type="button" role="tab" aria-selected="true" data-about-tab="summary">Overview</button>
-              <button class="about-tab" type="button" role="tab" aria-selected="false" data-about-tab="qa">QA Philosophy</button>
-              <button class="about-tab" type="button" role="tab" aria-selected="false" data-about-tab="leadership">Research &amp; Docs</button>
+        <!-- 4-Project Interactive Selector Strip -->
+        <div class="project-tabs" id="projectTabs" role="tablist" aria-label="Select featured project">
+          <button type="button" class="proj-tab is-active" role="tab" aria-selected="true" data-proj-select="elementopia">
+            <span class="proj-tab-num num">01</span>
+            <span class="proj-tab-name">Elementopia</span>
+            <span class="proj-tab-tag">React, Spring Boot</span>
+          </button>
+          <button type="button" class="proj-tab" role="tab" aria-selected="false" data-proj-select="trackademia">
+            <span class="proj-tab-num num">02</span>
+            <span class="proj-tab-name">Trackademia</span>
+            <span class="proj-tab-tag">React, Kotlin Android</span>
+          </button>
+          <button type="button" class="proj-tab" role="tab" aria-selected="false" data-proj-select="teknotes">
+            <span class="proj-tab-num num">03</span>
+            <span class="proj-tab-name">TekNotes</span>
+            <span class="proj-tab-tag">React, Spring Boot, MySQL</span>
+          </button>
+          <button type="button" class="proj-tab" role="tab" aria-selected="false" data-proj-select="academeet">
+            <span class="proj-tab-num num">04</span>
+            <span class="proj-tab-name">Academeet</span>
+            <span class="proj-tab-tag">Django, Python, Supabase</span>
+          </button>
+        </div>
+
+        <div class="projects-stage" id="projectsGrid">
+          <!-- Project 1: Elementopia -->
+          <article class="project-card is-active-proj" id="proj-elementopia" data-tags="react spring" data-project-id="elementopia">
+            <div class="project-specimen">
+              <div class="specimen-head">
+                <span class="num">01 / Flagship</span>
+                <span class="specimen-award">Best Presenter, ICDTE 2026 Japan</span>
+              </div>
+              <div class="specimen-preview">
+                <img src="assets/projects/elementopia-home-laptop.png" alt="Elementopia live web application interface" width="1280" height="800" loading="lazy" />
+              </div>
+              <div class="specimen-canvas">
+                <div class="elem-readout-bar">
+                  <span class="elem-big-sym" id="elemBigSym">He</span>
+                  <div class="elem-big-info">
+                    <strong id="elemReadout">Helium, 4.002 u, Noble Gas</strong>
+                    <span class="num" id="elemSub">Atomic #2, Shell 1s², Interactive Grade 9 Quest</span>
+                  </div>
+                </div>
+                <div class="mock-cards">
+                  <button type="button" class="mock-tile" data-sym="H" data-sub="Atomic #1, Shell 1s¹, Reactive Nonmetal" data-elem="Hydrogen, 1.008 u, Reactive Nonmetal"><span class="tile-sym">H</span><span class="tile-mass num">1.008</span></button>
+                  <button type="button" class="mock-tile mock-tile--active" data-sym="He" data-sub="Atomic #2, Shell 1s², Noble Gas" data-elem="Helium, 4.002 u, Noble Gas"><span class="tile-sym">He</span><span class="tile-mass num">4.002</span></button>
+                  <button type="button" class="mock-tile" data-sym="Li" data-sub="Atomic #3, Shell [He] 2s¹, Alkali Metal" data-elem="Lithium, 6.94 u, Alkali Metal"><span class="tile-sym">Li</span><span class="tile-mass num">6.94</span></button>
+                  <button type="button" class="mock-tile" data-sym="C" data-sub="Atomic #6, Shell [He] 2s² 2p², Organic Backbone" data-elem="Carbon, 12.011 u, Nonmetal"><span class="tile-sym">C</span><span class="tile-mass num">12.01</span></button>
+                  <button type="button" class="mock-tile" data-sym="O" data-sub="Atomic #8, Shell [He] 2s² 2p⁴, Essential Gas" data-elem="Oxygen, 15.999 u, Nonmetal"><span class="tile-sym">O</span><span class="tile-mass num">15.99</span></button>
+                </div>
+              </div>
+              <div class="qa-drawer" id="qa-elementopia" hidden>
+                <div class="qa-drawer-head">
+                  <span class="num">QA Suite · Elementopia</span>
+                  <span class="qa-summary num" data-qa-summary>Ready</span>
+                </div>
+                <ul class="qa-list" data-qa-list></ul>
+              </div>
             </div>
 
-            <div class="about-panel is-active" data-about-panel="summary">
-              <span class="card-kicker">Executive Summary</span>
-              <h3 class="about-headline">
-                Crafting dependable digital products from requirements to final verification.
-              </h3>
-              <p class="about-text">
-                I am a 4th-year Bachelor of Science in Information Technology student at
-                <strong>Cebu Institute of Technology – University</strong> with hands-on academic
-                and capstone experience across full-stack web &amp; Android development, human-centered
-                UI/UX design, and software testing.
+            <div class="project-body">
+              <div class="lens-badge lens-badge--qa"><span class="qa-dot" aria-hidden="true"></span>SRS Traceability 100% · Grade 9 UX Tested</div>
+              <div class="lens-badge lens-badge--dev">React SPA → Spring Boot REST → Supabase Postgres</div>
+              <div class="project-meta">
+                <span>Capstone, UI/UX &amp; Lead Documentation</span>
+                <span class="num">Jan 2026 to Present</span>
+              </div>
+              <h3 class="project-title">Elementopia</h3>
+              <p class="project-desc">
+                Gamified Grade 9 chemistry learning platform. Led interface architecture, complete SRS documentation, and the international research presentation in Okayama, Japan.
               </p>
-              <p class="about-text">
-                From leading system requirements and design documentation for our award-winning
-                capstone <strong>Elementopia</strong> to building multi-platform applications in React,
-                Spring Boot, Django, Kotlin, and Supabase, I thrive where product clarity meets
-                software reliability—and I am actively pursuing a <strong>Quality Assurance Internship</strong>.
-              </p>
+              <ul class="project-tech">
+                <li>React</li>
+                <li>Spring Boot</li>
+                <li>Java</li>
+                <li>Supabase</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn--primary" data-run-qa="elementopia">Run QA Suite</button>
+                <button type="button" class="btn btn--quiet" data-open-case="elementopia">Case Study</button>
+                <a href="https://elementopia-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Live Staging</a>
+                <a href="https://github.com/igoirshiy/Elementopia-Main" target="_blank" rel="noopener noreferrer" class="text-link">Source Code</a>
+              </div>
             </div>
-
-            <div class="about-panel" data-about-panel="qa" hidden>
-              <span class="card-kicker">Quality Engineering Approach</span>
-              <h3 class="about-headline">
-                Catching edge cases early so every release ships with confidence.
-              </h3>
-              <p class="about-text">
-                Great QA starts long before code freeze. By combining <strong>structured test matrices</strong>,
-                reproducible defect reports in <strong>Jira &amp; Tesmo</strong>, and deep empathy for end-user
-                flows, I verify both functional accuracy and visual UI consistency across browsers and Android devices.
-              </p>
-              <p class="about-text">
-                Because I actively build full-stack apps in React, Spring Boot, and Django, I understand
-                API contracts, database constraints, and state edge cases from the inside out.
-              </p>
-            </div>
-
-            <div class="about-panel" data-about-panel="leadership" hidden>
-              <span class="card-kicker">International Research &amp; Documentation</span>
-              <h3 class="about-headline">
-                Translating complex architectures into clear, actionable specifications.
-              </h3>
-              <p class="about-text">
-                As Lead Documentation &amp; UI/UX Designer for <strong>Elementopia</strong>, I organized
-                complete system requirements, user workflows, and research manuscripts—culminating in
-                the <strong>Best Presenter Award at ICDTE 2026 in Okayama, Japan</strong>.
-              </p>
-              <p class="about-text">
-                Clear documentation keeps developers, testers, and stakeholders aligned at every sprint milestone.
-              </p>
-            </div>
-
-            <dl class="info-list">
-              <div class="info-cell">
-                <dt>Location</dt>
-                <dd>Cebu, Philippines</dd>
-              </div>
-              <div class="info-cell">
-                <dt>Degree</dt>
-                <dd>BS Information Technology (4th Year)</dd>
-              </div>
-              <div class="info-cell">
-                <dt>Target Role</dt>
-                <dd>Quality Assurance / UI/UX Intern</dd>
-              </div>
-              <div class="info-cell">
-                <dt>Email</dt>
-                <dd>dabaloserica02@gmail.com</dd>
-              </div>
-            </dl>
           </article>
 
-          <div class="about-side">
-            <div class="stats-grid">
-              <a href="#projects" class="glass-card stat" data-spotlight data-tilt data-reveal="up" data-delay="0">
-                <div class="stat-top">
-                  <span class="stat-value" data-count="4" data-suffix="">0</span>
-                  <span class="stat-badge">LIVE ↗</span>
+          <!-- Project 2: Trackademia -->
+          <article class="project-card" id="proj-trackademia" data-tags="react spring mobile" data-project-id="trackademia" hidden>
+            <div class="project-specimen">
+              <div class="specimen-head">
+                <span class="num">02 / Cross-Platform</span>
+                <span>Web and Native Android</span>
+              </div>
+              <div class="specimen-preview">
+                <img src="assets/projects/trackademia-dashboard.jpg" alt="Trackademia live Task Board and Activity Feed interface" width="1600" height="800" loading="lazy" />
+              </div>
+              <div class="specimen-canvas specimen-canvas--row">
+                <button type="button" class="mock-ring num" id="mockTimerBtn" title="Toggle mini study timer">25:00</button>
+                <span class="specimen-note">Click timer to start or pause a study sprint.</span>
+              </div>
+              <div class="qa-drawer" id="qa-trackademia" hidden>
+                <div class="qa-drawer-head">
+                  <span class="num">QA Suite · Trackademia</span>
+                  <span class="qa-summary num" data-qa-summary>Ready</span>
                 </div>
-                <span class="stat-label">Deployed Web &amp; Mobile Projects</span>
-              </a>
-
-              <a href="#certificates" class="glass-card stat" data-spotlight data-tilt data-reveal="up" data-delay="80">
-                <div class="stat-top">
-                  <span class="stat-value" data-count="11" data-suffix="">0</span>
-                  <span class="stat-badge">VERIFIED ↗</span>
-                </div>
-                <span class="stat-label">Industry &amp; Academic Certificates</span>
-              </a>
-
-              <a href="#skills" class="glass-card stat" data-spotlight data-tilt data-reveal="up" data-delay="160">
-                <div class="stat-top">
-                  <span class="stat-value" data-count="100" data-suffix="+">0</span>
-                  <span class="stat-badge">HOURS ↗</span>
-                </div>
-                <span class="stat-label">Cloud, AI &amp; Security Training</span>
-              </a>
-
-              <a href="#journey" class="glass-card stat" data-spotlight data-tilt data-reveal="up" data-delay="240">
-                <div class="stat-top">
-                  <span class="stat-value" data-count="1" data-suffix="st">0</span>
-                  <span class="stat-badge">JAPAN ↗</span>
-                </div>
-                <span class="stat-label">Best Presenter · ICDTE 2026</span>
-              </a>
+                <ul class="qa-list" data-qa-list></ul>
+              </div>
             </div>
 
-            <article class="glass-card edu-card" data-spotlight data-reveal="right">
-              <div class="edu-header">
-                <div class="edu-icon" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                  </svg>
-                </div>
-                <div>
-                  <span class="card-kicker">Academic Institution</span>
-                  <h3 class="edu-school">Cebu Institute of Technology – University</h3>
-                  <p class="edu-degree">Bachelor of Science in Information Technology · 4th Year</p>
+            <div class="project-body">
+              <div class="lens-badge lens-badge--qa"><span class="qa-dot" aria-hidden="true"></span>Web + Android State Sync Verified</div>
+              <div class="lens-badge lens-badge--dev">React + Kotlin Android → Spring Boot JWT API</div>
+              <div class="project-meta">
+                <span>Solo Developer, Full-Stack &amp; Android</span>
+                <span class="num">Sept to Dec 2025</span>
+              </div>
+              <h3 class="project-title">Trackademia</h3>
+              <p class="project-desc">
+                Cross-platform academic productivity suite uniting a React web client, Spring Boot REST API, and native Kotlin Android app with task queues and Pomodoro timer.
+              </p>
+              <ul class="project-tech">
+                <li>React</li>
+                <li>Spring Boot</li>
+                <li>Kotlin</li>
+                <li>Java</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn--primary" data-run-qa="trackademia">Run QA Suite</button>
+                <button type="button" class="btn btn--quiet" data-open-case="trackademia">Case Study</button>
+                <a href="https://build-seven-neon.vercel.app" target="_blank" rel="noopener noreferrer" class="text-link">Live Demo</a>
+                <a href="https://github.com/ericadabalos/IT342-Dabalos-Trackademia" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: TekNotes -->
+          <article class="project-card" id="proj-teknotes" data-tags="react spring" data-project-id="teknotes" hidden>
+            <div class="project-specimen">
+              <div class="specimen-head">
+                <span class="num">03 / Repository</span>
+                <span>Collaborative Learning</span>
+              </div>
+              <div class="specimen-preview">
+                <img src="assets/projects/teknotes-home-laptop.png" alt="TekNotes live web application interface" width="1280" height="800" loading="lazy" />
+              </div>
+              <div class="specimen-canvas">
+                <div class="mock-doc-grid">
+                  <button type="button" class="mock-doc is-bookmarked" data-bookmark-toggle aria-pressed="true">PDF Algorithms</button>
+                  <button type="button" class="mock-doc" data-bookmark-toggle aria-pressed="false">PPT Cloud Arch</button>
+                  <button type="button" class="mock-doc" data-bookmark-toggle aria-pressed="false">DOC QA Matrix</button>
                 </div>
               </div>
-              <div class="edu-chips">
-                <span class="chip">Data Structures &amp; Algorithms</span>
-                <span class="chip">Web Development</span>
-                <span class="chip">Application Development</span>
-                <span class="chip">Systems Integration</span>
-                <span class="chip">Information Security</span>
-                <span class="chip">Data Analytics</span>
-                <span class="chip">Networking</span>
-                <span class="chip">Systems Administration</span>
+              <div class="qa-drawer" id="qa-teknotes" hidden>
+                <div class="qa-drawer-head">
+                  <span class="num">QA Suite · TekNotes</span>
+                  <span class="qa-summary num" data-qa-summary>Ready</span>
+                </div>
+                <ul class="qa-list" data-qa-list></ul>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="lens-badge lens-badge--qa"><span class="qa-dot" aria-hidden="true"></span>MIME Upload &amp; Route Guard Verified</div>
+              <div class="lens-badge lens-badge--dev">React Router → Spring Boot API → MySQL</div>
+              <div class="project-meta">
+                <span>Team Project, Front-End &amp; Integration</span>
+                <span class="num">2025</span>
+              </div>
+              <h3 class="project-title">TekNotes</h3>
+              <p class="project-desc">
+                Peer-learning hub for uploading, searching, and bookmarking course materials (PDF, PPT, DOC), joining study groups, and managing authenticated dashboards.
+              </p>
+              <ul class="project-tech">
+                <li>React</li>
+                <li>React Router</li>
+                <li>Spring Boot</li>
+                <li>Java</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn--primary" data-run-qa="teknotes">Run QA Suite</button>
+                <button type="button" class="btn btn--quiet" data-open-case="teknotes">Case Study</button>
+                <a href="https://teknotes-web.vercel.app" target="_blank" rel="noopener noreferrer" class="text-link">Live Demo</a>
+                <a href="https://github.com/Melessa-mooh/TekNotes" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Academeet -->
+          <article class="project-card" id="proj-academeet" data-tags="django" data-project-id="academeet" hidden>
+            <div class="project-specimen">
+              <div class="specimen-head">
+                <span class="num">04 / Scheduling</span>
+                <span>Campus Advising Queue</span>
+              </div>
+              <div class="specimen-preview">
+                <img src="assets/projects/academeet-home-laptop.png" alt="Academeet live web application interface" width="1280" height="800" loading="lazy" />
+              </div>
+              <div class="specimen-canvas specimen-canvas--row">
+                <button type="button" class="mock-slot" id="mockQueueBtn">Join Queue #02</button>
+                <span class="specimen-note">Faculty status synced for CIT-U advising.</span>
+              </div>
+              <div class="qa-drawer" id="qa-academeet" hidden>
+                <div class="qa-drawer-head">
+                  <span class="num">QA Suite · Academeet</span>
+                  <span class="qa-summary num" data-qa-summary>Ready</span>
+                </div>
+                <ul class="qa-list" data-qa-list></ul>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="lens-badge lens-badge--qa"><span class="qa-dot" aria-hidden="true"></span>Concurrency &amp; Queue Boundary Tested</div>
+              <div class="lens-badge lens-badge--dev">Django MVT → Supabase PostgreSQL</div>
+              <div class="project-meta">
+                <span>Academic Project, Consultation Platform</span>
+                <span class="num">Jan to May 2025</span>
+              </div>
+              <h3 class="project-title">Academeet</h3>
+              <p class="project-desc">
+                Faculty availability and consultation queue platform built for CIT-U students to check real-time schedules, book advising slots, and organize virtual queue updates.
+              </p>
+              <ul class="project-tech">
+                <li>Django</li>
+                <li>Python</li>
+                <li>Markup &amp; CSS</li>
+                <li>Supabase</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn--primary" data-run-qa="academeet">Run QA Suite</button>
+                <button type="button" class="btn btn--quiet" data-open-case="academeet">Case Study</button>
+                <a href="https://academeet-web.vercel.app" target="_blank" rel="noopener noreferrer" class="text-link">Live Demo</a>
+                <a href="https://github.com/lVIN15/CSIT327-G3-ACADEMEET" target="_blank" rel="noopener noreferrer" class="text-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03 · CRAFT (Split Interactive Workbench: About + Expertise + Skills) -->
+    <section class="section section--tinted" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Precision in testing, clarity in design.</h2>
+          <p class="section-sub">Switch perspectives, expand engineering deliverables, or inspect skills live on the workbench.</p>
+        </div>
+
+        <div class="craft-grid">
+          <!-- Left Pane: About Tabs + Education + Semantic Expertise Accordion -->
+          <div class="craft-left">
+            <article class="about-story" data-spotlight data-reveal>
+              <div class="about-tabs" role="tablist" aria-label="Profile perspectives">
+                <button class="about-tab is-active" type="button" role="tab" aria-selected="true" data-about-tab="summary">Overview</button>
+                <button class="about-tab" type="button" role="tab" aria-selected="false" data-about-tab="qa">QA Philosophy</button>
+                <button class="about-tab" type="button" role="tab" aria-selected="false" data-about-tab="leadership">Research &amp; Docs</button>
+              </div>
+
+              <div class="about-panel is-active" data-about-panel="summary">
+                <h3 class="about-headline">Dependable digital products from requirements to verification.</h3>
+                <p class="about-text">
+                  I am a 4th-year BS Information Technology student at Cebu Institute of Technology University with capstone experience across full-stack web, native Android, UI/UX design, and software testing.
+                </p>
+                <p class="about-text">
+                  From leading requirements and design documentation for Elementopia to building applications in React, Spring Boot, Django, Kotlin, and Supabase, I am actively pursuing a Quality Assurance Internship.
+                </p>
+              </div>
+
+              <div class="about-panel" data-about-panel="qa" hidden>
+                <h3 class="about-headline">Catching edge cases early so every release ships cleanly.</h3>
+                <p class="about-text">
+                  By combining structured test matrices, reproducible defect reports in Jira and Tesmo, and empathy for end-user flows, I verify functional accuracy and visual consistency across browsers and Android devices.
+                </p>
+                <p class="about-text">
+                  Building full-stack apps in React, Spring Boot, and Django gives me a direct view into API contracts, database constraints, and state edge cases.
+                </p>
+              </div>
+
+              <div class="about-panel" data-about-panel="leadership" hidden>
+                <h3 class="about-headline">Translating complex systems into clear specifications.</h3>
+                <p class="about-text">
+                  As Lead Documentation and UI/UX Designer for Elementopia, I organized system requirements, workflows, and research manuscripts, earning the Best Presenter Award at ICDTE 2026 in Okayama, Japan.
+                </p>
+                <p class="about-text">
+                  Clear specifications keep developers, testers, and stakeholders aligned through every sprint milestone.
+                </p>
+              </div>
+
+              <dl class="info-list">
+                <div class="info-cell"><dt>Location</dt><dd>Cebu, Philippines</dd></div>
+                <div class="info-cell"><dt>Degree</dt><dd>BS Information Technology (4th Year)</dd></div>
+                <div class="info-cell"><dt>Target role</dt><dd>Quality Assurance / UI/UX Intern</dd></div>
+                <div class="info-cell"><dt>Email</dt><dd>dabaloserica02@gmail.com</dd></div>
+              </dl>
+            </article>
+
+            <div class="craft-left-col">
+              <article class="edu-card" data-spotlight data-reveal>
+                <h3 class="edu-school">Cebu Institute of Technology University</h3>
+                <p class="edu-degree">Bachelor of Science in Information Technology, 4th Year</p>
+                <p class="edu-coursework">Coursework: Data Structures &amp; Algorithms, Web &amp; App Development, Systems Integration, Information Security, Data Analytics, and Networking.</p>
+              </article>
+
+              <!-- Semantic Accordion Expertise Pillars -->
+              <div class="services-deck" id="services">
+                <div class="service-card is-expanded" data-spotlight>
+                  <button type="button" class="service-trigger" aria-expanded="true" aria-controls="svc-panel-1">
+                    <span class="service-index num">01</span>
+                    <span class="service-title">Quality Assurance &amp; Testing</span>
+                    <span class="service-chevron" aria-hidden="true"></span>
+                  </button>
+                  <div class="service-drawer" id="svc-panel-1">
+                    <p class="service-desc">Structured test cases, Jira and Tesmo defect triage, and cross-device release verification.</p>
+                    <p class="service-deliv">Deliverables: Test Suites, Regression Checklists, Bug Reproduction Logs, UI Audits.</p>
+                  </div>
+                </div>
+
+                <div class="service-card" data-spotlight>
+                  <button type="button" class="service-trigger" aria-expanded="false" aria-controls="svc-panel-2">
+                    <span class="service-index num">02</span>
+                    <span class="service-title">UI/UX &amp; Product Design</span>
+                    <span class="service-chevron" aria-hidden="true"></span>
+                  </button>
+                  <div class="service-drawer" id="svc-panel-2" hidden>
+                    <p class="service-desc">Accessible Figma user journeys from gamified classroom platforms to productivity dashboards.</p>
+                    <p class="service-deliv">Deliverables: Interactive Wireframes, Component Libraries, User Flows, Responsive Layouts.</p>
+                  </div>
+                </div>
+
+                <div class="service-card" data-spotlight>
+                  <button type="button" class="service-trigger" aria-expanded="false" aria-controls="svc-panel-3">
+                    <span class="service-index num">03</span>
+                    <span class="service-title">Full-Stack Web &amp; Mobile</span>
+                    <span class="service-chevron" aria-hidden="true"></span>
+                  </button>
+                  <div class="service-drawer" id="svc-panel-3" hidden>
+                    <p class="service-desc">React, Spring Boot, Django, native Kotlin Android, and PostgreSQL / Supabase backends.</p>
+                    <p class="service-deliv">Deliverables: SPA Frontends, REST APIs, Native Kotlin Clients, Relational Schemas.</p>
+                  </div>
+                </div>
+
+                <div class="service-card" data-spotlight>
+                  <button type="button" class="service-trigger" aria-expanded="false" aria-controls="svc-panel-4">
+                    <span class="service-index num">04</span>
+                    <span class="service-title">Systems Documentation</span>
+                    <span class="service-chevron" aria-hidden="true"></span>
+                  </button>
+                  <div class="service-drawer" id="svc-panel-4" hidden>
+                    <p class="service-desc">SRS packages, architecture specs, and conference papers that align engineering teams.</p>
+                    <p class="service-deliv">Deliverables: SRS and SDD Packages, Traceability Matrices, Conference Papers, User Guides.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        <!-- Dedicated Full-Width Visual Skills Showcase (Clean Reference-2 Hierarchy) -->
+        <div class="skills-showcase" id="skills">
+          <div class="skills-boxed-head"><span>Skills</span></div>
+
+          <div class="skill-inspector skill-inspector--wide" id="skillInspector">
+            <div class="inspector-main">
+              <div class="inspector-top">
+                <h3 class="skill-inspector-name" id="skillInspectName">Jira &amp; Tesmo</h3>
+                <span class="skill-inspector-tag" id="skillInspectCat">QA and test management</span>
+              </div>
+              <p class="skill-inspector-desc" id="skillInspectDesc">
+                Structured test case authoring, sprint defect tracking, severity triage, and regression verification across web and mobile releases.
+              </p>
+            </div>
+            <div class="inspector-side">
+              <div class="skill-meter" aria-hidden="true">
+                <span class="skill-meter-label">Workflow Depth</span>
+                <div class="skill-meter-track"><span class="skill-meter-fill" id="skillMeterFill"></span></div>
+              </div>
+              <div class="skill-inspector-projects" id="skillInspectProjects">
+                <a href="#projects" class="inspector-pill">Elementopia</a>
+                <a href="#projects" class="inspector-pill">Trackademia</a>
+                <a href="#projects" class="inspector-pill">TekNotes</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-columns">
+            <article class="skill-panel">
+              <h3 class="skill-panel-title">Using now</h3>
+              <div class="skill-icon-grid" id="skillChipsLang">
+                <button type="button" class="chip skill-logo-tile is-interactive is-selected" aria-pressed="true" data-skill="Jira &amp; Tesmo" data-cat="QA and test management" data-desc="Structured test case authoring, sprint defect tracking, severity triage, and regression verification across web and mobile releases." data-used="Elementopia,Trackademia,TekNotes">
+                  <i class="devicon-jira-plain colored" aria-hidden="true"></i><span>Jira &amp; Tesmo</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Figma" data-cat="UI/UX prototyping" data-desc="High-fidelity interface systems, interactive wireframes, and student-tested gamified learning layouts." data-used="Elementopia,Trackademia,Academeet">
+                  <i class="devicon-figma-plain colored" aria-hidden="true"></i><span>Figma</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="React" data-cat="Frontend framework" data-desc="Component-driven single-page applications with React Router, protected dashboards, and REST hooks." data-used="Elementopia,Trackademia,TekNotes">
+                  <i class="devicon-react-original colored" aria-hidden="true"></i><span>React</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="JavaScript" data-cat="Frontend language" data-desc="Interactive component logic, asynchronous API state handling, and responsive browser interfaces." data-used="Elementopia,Trackademia,TekNotes">
+                  <i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="HTML5" data-cat="Web standards" data-desc="Semantic accessible markup and structured document architecture." data-used="Elementopia,Academeet,Portfolio">
+                  <i class="devicon-html5-plain colored" aria-hidden="true"></i><span>HTML5</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="CSS3" data-cat="Web standards" data-desc="Responsive grid systems, modern layout choreography, and accessible visual tokens." data-used="Elementopia,Academeet,Portfolio">
+                  <i class="devicon-css3-plain colored" aria-hidden="true"></i><span>CSS3</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Java" data-cat="Backend language" data-desc="Object-oriented REST service engineering with Spring Boot, JPA entities, and data validation." data-used="Elementopia,Trackademia,TekNotes">
+                  <i class="devicon-java-plain colored" aria-hidden="true"></i><span>Java</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Spring Boot" data-cat="Backend framework" data-desc="Java REST APIs, authentication endpoints, Maven builds, and relational ORM persistence." data-used="Elementopia,Trackademia,TekNotes">
+                  <i class="devicon-spring-original colored" aria-hidden="true"></i><span>Spring Boot</span>
+                </button>
+              </div>
+            </article>
+
+            <article class="skill-panel">
+              <h3 class="skill-panel-title">Backend, mobile &amp; cloud</h3>
+              <div class="skill-icon-grid">
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Kotlin" data-cat="Mobile language" data-desc="Native Android client development in Android Studio with REST API integration and clean mobile UI flows." data-used="Trackademia">
+                  <i class="devicon-kotlin-plain colored" aria-hidden="true"></i><span>Kotlin</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Python" data-cat="Backend and data" data-desc="Django web application backends, faculty queue workflows, and Kaggle data visualization." data-used="Academeet,Kaggle Data Viz">
+                  <i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Django" data-cat="Python framework" data-desc="Full-stack MVT architecture powering real-time faculty schedule tracking and consultation queues." data-used="Academeet">
+                  <i class="devicon-django-plain" aria-hidden="true"></i><span>Django</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="PostgreSQL" data-cat="Relational database" data-desc="Structured relational storage, query optimization, and schema constraints." data-used="Elementopia,Trackademia,Academeet">
+                  <i class="devicon-postgresql-plain colored" aria-hidden="true"></i><span>PostgreSQL</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Supabase" data-cat="Cloud database" data-desc="Managed PostgreSQL schemas, cloud persistence, and realtime backend integration." data-used="Elementopia,Trackademia,Academeet">
+                  <i class="devicon-supabase-plain colored" aria-hidden="true"></i><span>Supabase</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="MySQL" data-cat="Relational database" data-desc="Structured relational storage for peer-learning repositories and cloud app services." data-used="TekNotes">
+                  <i class="devicon-mysql-original colored" aria-hidden="true"></i><span>MySQL</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="AWS Cloud" data-cat="Cloud architecture" data-desc="92+ hours of AWS Academy training across Cloud Architecting, Cloud Foundations, and Generative AI." data-used="3 AWS Certificates">
+                  <i class="devicon-amazonwebservices-plain-wordmark colored" aria-hidden="true"></i><span>AWS</span>
+                </button>
+                <button type="button" class="chip skill-logo-tile is-interactive" aria-pressed="false" data-skill="Git &amp; GitHub" data-cat="Version control" data-desc="Collaborative Git branching, Maven build lifecycles, and cloud staging deployments." data-used="All 4 Projects">
+                  <i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span>
+                </button>
               </div>
             </article>
           </div>
@@ -395,431 +637,13 @@
       </div>
     </section>
 
-    <!-- 02 · CORE EXPERTISE -->
-    <section class="section section-alt" id="services">
-      <div class="container">
-        <div class="section-head" data-reveal="up">
-          <span class="section-tag">02 — CORE PILLARS</span>
-          <h2 class="section-title">Where I Deliver <span class="text-royal">Impact.</span></h2>
-          <p class="section-sub">
-            Hover or click any pillar to explore my workflow across quality engineering, product design, full-stack development, and technical specifications.
-          </p>
-        </div>
-
-        <div class="services-grid">
-          <article class="glass-card service-card" data-spotlight data-tilt tabindex="0" data-reveal="up" data-delay="0">
-            <div class="service-num">01</div>
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <path d="m9 12 2 2 4-4"></path>
-              </svg>
-            </div>
-            <h3 class="service-title">Quality Assurance &amp; Testing</h3>
-            <p class="service-desc">
-              Designing structured test cases, tracking defects with Jira &amp; Tesmo, validating edge cases, and ensuring release confidence across web and mobile flows.
-            </p>
-            <div class="service-drawer">
-              <p>Deliverables: Test Suites · Regression Checklists · Bug Reproduction Logs · UI Consistency Audits</p>
-            </div>
-            <ul class="service-tags">
-              <li>Test Planning</li>
-              <li>Jira &amp; Tesmo</li>
-              <li>Bug Triage</li>
-            </ul>
-          </article>
-
-          <article class="glass-card service-card" data-spotlight data-tilt tabindex="0" data-reveal="up" data-delay="90">
-            <div class="service-num">02</div>
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                <path d="M3 9h18M9 21V9"></path>
-              </svg>
-            </div>
-            <h3 class="service-title">UI/UX &amp; Product Design</h3>
-            <p class="service-desc">
-              Prototyping intuitive, accessible user journeys in Figma—from gamified classroom platforms to clean academic productivity dashboards.
-            </p>
-            <div class="service-drawer">
-              <p>Deliverables: Interactive Wireframes · Component Libraries · User Flows · Responsive Layouts</p>
-            </div>
-            <ul class="service-tags">
-              <li>Figma Wireframes</li>
-              <li>Design Systems</li>
-              <li>Usability</li>
-            </ul>
-          </article>
-
-          <article class="glass-card service-card" data-spotlight data-tilt tabindex="0" data-reveal="up" data-delay="180">
-            <div class="service-num">03</div>
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
-              </svg>
-            </div>
-            <h3 class="service-title">Full-Stack Web &amp; Mobile</h3>
-            <p class="service-desc">
-              Building responsive applications powered by React, Spring Boot, Django, native Kotlin Android, and cloud databases like Supabase &amp; PostgreSQL.
-            </p>
-            <div class="service-drawer">
-              <p>Deliverables: SPA Frontends · REST APIs · Native Kotlin Clients · Relational Schemas</p>
-            </div>
-            <ul class="service-tags">
-              <li>React &amp; Kotlin</li>
-              <li>Spring Boot</li>
-              <li>Django &amp; SQL</li>
-            </ul>
-          </article>
-
-          <article class="glass-card service-card" data-spotlight data-tilt tabindex="0" data-reveal="up" data-delay="270">
-            <div class="service-num">04</div>
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                <polyline points="14 2 14 8 20 8"></polyline>
-                <line x1="16" y1="13" x2="8" y2="13"></line>
-                <line x1="16" y1="17" x2="8" y2="17"></line>
-              </svg>
-            </div>
-            <h3 class="service-title">Systems Documentation</h3>
-            <p class="service-desc">
-              Authoring comprehensive SRS packages, architecture specifications, and user manuals that keep cross-functional engineering teams aligned.
-            </p>
-            <div class="service-drawer">
-              <p>Deliverables: SRS &amp; SDD Packages · Traceability Matrices · Conference Papers · User Guides</p>
-            </div>
-            <ul class="service-tags">
-              <li>SRS &amp; Specs</li>
-              <li>Workflows</li>
-              <li>Research Papers</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 · SELECTED PROJECTS -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head-split" data-reveal="up">
-          <div>
-            <span class="section-tag">03 — PORTFOLIO SHOWCASE</span>
-            <h2 class="section-title">Selected <span class="text-royal">Projects.</span></h2>
-            <p class="section-sub">Filter by stack, interact with the live previews, or open any project’s Case Study &amp; QA Inspector.</p>
-          </div>
-
-          <div class="filter-bar" data-filter-group="projects" role="tablist" aria-label="Filter projects by technology">
-            <span class="filter-indicator" aria-hidden="true"></span>
-            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter-btn" type="button" data-filter="react" role="tab" aria-selected="false">React</button>
-            <button class="filter-btn" type="button" data-filter="spring" role="tab" aria-selected="false">Spring Boot</button>
-            <button class="filter-btn" type="button" data-filter="django" role="tab" aria-selected="false">Django</button>
-            <button class="filter-btn" type="button" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
-          </div>
-        </div>
-
-        <div class="projects-grid" id="projectsGrid">
-          <!-- Featured Project 1: Elementopia -->
-          <article class="glass-card project-card project-card--featured" data-spotlight data-tilt data-tags="react spring" data-project-id="elementopia" data-reveal="up">
-            <div class="project-visual v-1">
-              <span class="project-watermark" aria-hidden="true">01</span>
-              <span class="project-badge project-badge--gold">★ Best Presenter · ICDTE 2026 Japan</span>
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <div class="mock-url">elementopia-frontend.vercel.app</div>
-                </div>
-                <div class="mock-screen">
-                  <div class="mock-hero-pill">INTERACTIVE ELEMENT SELECTOR · CLICK A TILE</div>
-                  <div class="mock-title" id="elemReadout">ELEMENTOPIA · Helium (4.002 u)</div>
-                  <div class="mock-cards">
-                    <button type="button" class="mock-tile" data-elem="Hydrogen · 1.008 u · Reactive Nonmetal"><span>H</span><small>1.008</small></button>
-                    <button type="button" class="mock-tile mock-tile--active" data-elem="Helium · 4.002 u · Noble Gas"><span>He</span><small>4.002</small></button>
-                    <button type="button" class="mock-tile" data-elem="Lithium · 6.94 u · Alkali Metal"><span>Li</span><small>6.94</small></button>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="project-role">Capstone · UI/UX Designer &amp; Lead Documentation</span>
-                <span class="project-date">Jan 2026 – Present</span>
-              </div>
-              <h3 class="project-title">Elementopia</h3>
-              <p class="project-desc">
-                An interactive, gamified chemistry learning platform crafted for Grade 9 students.
-                Spearheaded the user interface architecture, system requirements specification, and
-                international research presentation honored with the Best Presenter Award in Okayama, Japan.
-              </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>Spring Boot</span>
-                <span>Java</span>
-                <span>Supabase</span>
-                <span>PostgreSQL</span>
-              </div>
-              <div class="project-actions">
-                <button type="button" class="btn btn-primary btn-sm" data-open-case="elementopia">
-                  <span>Case Study &amp; QA</span>
-                  <span aria-hidden="true">✦</span>
-                </button>
-                <a href="https://elementopia-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
-                  <span>Live Staging</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/igoirshiy/Elementopia-Main" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-                  <span>Source Code</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 2: Trackademia -->
-          <article class="glass-card project-card" data-spotlight data-tilt data-tags="react spring mobile" data-project-id="trackademia" data-reveal="up" data-delay="80">
-            <div class="project-visual v-2">
-              <span class="project-watermark" aria-hidden="true">02</span>
-              <span class="project-badge">Web + Native Android</span>
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <div class="mock-url">trackademia · click timer</div>
-                </div>
-                <div class="mock-screen">
-                  <div class="mock-stat-row">
-                    <button type="button" class="mock-ring" id="mockTimerBtn" title="Click to toggle mini study timer">25:00</button>
-                    <div class="mock-bars">
-                      <span></span><span></span><span></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="project-role">Solo Developer · Full-Stack &amp; Android</span>
-                <span class="project-date">Sept – Dec 2025</span>
-              </div>
-              <h3 class="project-title">Trackademia</h3>
-              <p class="project-desc">
-                Cross-platform academic productivity ecosystem uniting a React web client, Spring Boot REST API, and native Kotlin Android app with task prioritization, Pomodoro study timer, and activity logs.
-              </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>Spring Boot</span>
-                <span>Kotlin</span>
-                <span>Java</span>
-                <span>PostgreSQL</span>
-              </div>
-              <div class="project-actions">
-                <button type="button" class="btn btn-primary btn-sm" data-open-case="trackademia">
-                  <span>Case Study &amp; QA</span>
-                  <span aria-hidden="true">✦</span>
-                </button>
-                <a href="https://build-seven-neon.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
-                  <span>Live Demo</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/ericadabalos/IT342-Dabalos-Trackademia" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-                  <span>GitHub</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 3: TekNotes -->
-          <article class="glass-card project-card" data-spotlight data-tilt data-tags="react spring" data-project-id="teknotes" data-reveal="up" data-delay="160">
-            <div class="project-visual v-3">
-              <span class="project-watermark" aria-hidden="true">03</span>
-              <span class="project-badge">Collaborative Repository</span>
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <div class="mock-url">teknotes-web.vercel.app</div>
-                </div>
-                <div class="mock-screen">
-                  <div class="mock-doc-grid">
-                    <button type="button" class="mock-doc is-bookmarked" data-bookmark-toggle>★ PDF · Algorithms</button>
-                    <button type="button" class="mock-doc" data-bookmark-toggle>☆ PPT · Cloud Arch</button>
-                    <button type="button" class="mock-doc" data-bookmark-toggle>☆ DOC · QA Matrix</button>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="project-role">Team Project · Front-End &amp; Integration</span>
-                <span class="project-date">2025</span>
-              </div>
-              <h3 class="project-title">TekNotes</h3>
-              <p class="project-desc">
-                Centralized peer-learning hub enabling students to upload, search, and bookmark course materials (PDF, PPT, DOC), join study groups, and manage authenticated dashboards.
-              </p>
-              <div class="project-tech">
-                <span>React</span>
-                <span>React Router</span>
-                <span>Spring Boot</span>
-                <span>Java</span>
-                <span>MySQL</span>
-              </div>
-              <div class="project-actions">
-                <button type="button" class="btn btn-primary btn-sm" data-open-case="teknotes">
-                  <span>Case Study &amp; QA</span>
-                  <span aria-hidden="true">✦</span>
-                </button>
-                <a href="https://teknotes-web.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
-                  <span>Live Demo</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/Melessa-mooh/TekNotes" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-                  <span>GitHub</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project 4: Academeet -->
-          <article class="glass-card project-card" data-spotlight data-tilt data-tags="django" data-project-id="academeet" data-reveal="up" data-delay="240">
-            <div class="project-visual v-4">
-              <span class="project-watermark" aria-hidden="true">04</span>
-              <span class="project-badge">Campus Scheduling</span>
-              <div class="mock-window">
-                <div class="mock-bar">
-                  <span></span><span></span><span></span>
-                  <div class="mock-url">academeet-web.vercel.app</div>
-                </div>
-                <div class="mock-screen">
-                  <div class="mock-queue">
-                    <button type="button" class="mock-slot is-open" id="mockQueueBtn">● Prof. Available · Click to Join Queue #02</button>
-                    <div class="mock-slot">Consultation Synced · CIT–U</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="project-role">Academic Project · Consultation Platform</span>
-                <span class="project-date">Jan – May 2025</span>
-              </div>
-              <h3 class="project-title">Academeet</h3>
-              <p class="project-desc">
-                Faculty availability and consultation queue platform built for CIT-U students to check real-time professor schedules, book advising slots, and streamline virtual queue updates.
-              </p>
-              <div class="project-tech">
-                <span>Django</span>
-                <span>Python</span>
-                <span>HTML &amp; CSS</span>
-                <span>Supabase</span>
-                <span>PostgreSQL</span>
-              </div>
-              <div class="project-actions">
-                <button type="button" class="btn btn-primary btn-sm" data-open-case="academeet">
-                  <span>Case Study &amp; QA</span>
-                  <span aria-hidden="true">✦</span>
-                </button>
-                <a href="https://academeet-web.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">
-                  <span>Live Demo</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a href="https://github.com/lVIN15/CSIT327-G3-ACADEMEET" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-                  <span>GitHub</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 · JOURNEY & MILESTONES TIMELINE -->
-    <section class="section section-alt" id="journey">
-      <div class="container">
-        <div class="section-head section-head--center" data-reveal="up">
-          <span class="section-tag">04 — MILESTONES</span>
-          <h2 class="section-title">Academic &amp; Engineering <span class="text-royal">Journey.</span></h2>
-          <p class="section-sub">Key recognitions, cloud certifications, and full-stack releases.</p>
-        </div>
-
-        <div class="timeline" id="timeline">
-          <div class="timeline-line" aria-hidden="true">
-            <div class="timeline-progress" id="timelineProgress"></div>
-          </div>
-
-          <div class="timeline-item timeline-item--highlight" data-reveal="left">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="glass-card timeline-card" data-spotlight>
-              <span class="timeline-date">OCT 30 – NOV 1, 2026 · OKAYAMA, JAPAN</span>
-              <h3 class="timeline-title">Best Presenter Award — ICDTE 2026 International Conferences</h3>
-              <p class="timeline-text">
-                Presented our capstone research internationally in Okayama, Japan, earning the Best Presenter recognition for clarity, system design depth, and educational impact.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item" data-reveal="right">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="glass-card timeline-card" data-spotlight>
-              <span class="timeline-date">OCT – DEC 2026 · AMAZON WEB SERVICES</span>
-              <h3 class="timeline-title">AWS Academy Cloud Architecting, Cloud &amp; GenAI Foundations</h3>
-              <p class="timeline-text">
-                Completed 92+ cumulative hours of intensive AWS Academy training covering cloud architecture patterns, distributed resilience, and generative AI foundations.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item" data-reveal="left">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="glass-card timeline-card" data-spotlight>
-              <span class="timeline-date">JAN 2026 – PRESENT · CAPSTONE</span>
-              <h3 class="timeline-title">Elementopia — UI/UX &amp; Lead Documentation</h3>
-              <p class="timeline-text">
-                Architected the gamified student interface and led end-to-end system requirements and technical documentation for Grade 9 chemistry education.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item" data-reveal="right">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="glass-card timeline-card" data-spotlight>
-              <span class="timeline-date">AUG – OCT 2026 · IBM SKILLSBUILD</span>
-              <h3 class="timeline-title">IBM Cybersecurity &amp; Artificial Intelligence Fundamentals</h3>
-              <p class="timeline-text">
-                Earned verified IBM SkillsBuild credentials in threat mitigation, security principles, and AI system fundamentals.
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item" data-reveal="left">
-            <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="glass-card timeline-card" data-spotlight>
-              <span class="timeline-date">JAN – DEC 2025 · FULL-STACK &amp; MOBILE</span>
-              <h3 class="timeline-title">Shipped Trackademia, TekNotes &amp; Academeet</h3>
-              <p class="timeline-text">
-                Engineered and deployed three full-stack platforms spanning React, Spring Boot, Django, MySQL/PostgreSQL, and native Kotlin Android.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 · CERTIFICATES & AWARDS GALLERY -->
+    <!-- CHAPTER 04 · CREDENTIALS (Custom Interactive Master-Detail Exhibit Stage) -->
     <section class="section" id="certificates">
       <div class="container">
-        <div class="section-head-split" data-reveal="up">
+        <div class="section-head-split">
           <div>
-            <span class="section-tag">05 — VERIFIED CREDENTIALS</span>
-            <h2 class="section-title">Certificates &amp; <span class="text-royal">Awards.</span></h2>
-            <p class="section-sub">Click any certificate card to inspect the full high-resolution document.</p>
+            <h2 class="section-title">Certificates and awards</h2>
+            <p class="section-sub">Select any credential from the proof shelf to inspect it live on the exhibit stage, or open full-screen.</p>
           </div>
 
           <div class="cert-controls">
@@ -832,476 +656,284 @@
                 type="search"
                 id="certSearch"
                 class="cert-search-input"
-                placeholder="Search AWS, IBM, Japan, AI..."
+                placeholder="Search AWS, IBM, Japan, AI"
                 aria-label="Search certificates"
               />
             </div>
-
-            <div class="filter-bar" data-filter-group="certs" role="tablist" aria-label="Filter certificates">
-              <span class="filter-indicator" aria-hidden="true"></span>
-              <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All (11)</button>
-              <button class="filter-btn" type="button" data-filter="award" role="tab" aria-selected="false">Award</button>
-              <button class="filter-btn" type="button" data-filter="aws" role="tab" aria-selected="false">AWS</button>
-              <button class="filter-btn" type="button" data-filter="ibm" role="tab" aria-selected="false">IBM</button>
-              <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false">AI &amp; Data</button>
-              <button class="filter-btn" type="button" data-filter="academic" role="tab" aria-selected="false">Academic</button>
-            </div>
+            <span class="cert-count num" id="certCount">Showing 11 of 11</span>
           </div>
         </div>
 
-        <div class="cert-grid" id="certGrid">
-          <!-- 1. ICDTE 2026 -->
-          <article
-            class="glass-card cert-card cert-card--featured"
-            tabindex="0"
-            role="button"
-            aria-label="View Best Presenter Award — ICDTE 2026 certificate"
-            data-category="award"
-            data-title="Best Presenter Award — ICDTE 2026 International Conferences"
-            data-issuer="ICDTE 2026 · Okayama, Japan"
-            data-date="October 30 – November 1, 2026"
-            data-img="assets/certificates/icdte-2026.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/icdte-2026.png" alt="Best Presenter Award — ICDTE 2026 certificate" loading="lazy" />
-              <span class="cert-badge cert-badge--gold">★ International Award</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">Oct 30 – Nov 1, 2026 · Okayama, Japan</span>
-              <h3 class="cert-title">Best Presenter Award — ICDTE 2026 International Conferences</h3>
-              <p class="cert-issuer">International Conference on Digital Technology in Education</p>
-            </div>
-          </article>
+        <div class="cert-toolbar">
+          <div class="filter-bar" data-filter-group="certs" role="tablist" aria-label="Filter certificates">
+            <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All (11)</button>
+            <button class="filter-btn" type="button" data-filter="award" role="tab" aria-selected="false">Award</button>
+            <button class="filter-btn" type="button" data-filter="aws" role="tab" aria-selected="false">AWS</button>
+            <button class="filter-btn" type="button" data-filter="ibm" role="tab" aria-selected="false">IBM</button>
+            <button class="filter-btn" type="button" data-filter="ai" role="tab" aria-selected="false">AI &amp; Data</button>
+            <button class="filter-btn" type="button" data-filter="academic" role="tab" aria-selected="false">Academic</button>
+          </div>
+        </div>
 
-          <!-- 2. AWS Cloud Architecting -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View AWS Academy Graduate — Cloud Architecting certificate"
-            data-category="aws"
-            data-title="AWS Academy Graduate — Cloud Architecting"
-            data-issuer="Amazon Web Services (AWS) Academy · 60 Hours"
-            data-date="December 3, 2026"
-            data-img="assets/certificates/aws-cloud-architecting.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/aws-cloud-architecting.png" alt="AWS Academy Cloud Architecting certificate" loading="lazy" />
-              <span class="cert-badge">AWS · 60 hrs</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
+        <!-- Custom Interactive Exhibit: Live Spotlight Viewer + All-11 Interactive Proof Shelf -->
+        <div class="cert-exhibit">
+          <div class="exhibit-viewer" id="certExhibitViewer">
+            <div class="exhibit-frame" id="exhibitFrame" title="Click to open full-screen">
+              <img id="exhibitImg" src="assets/certificates/icdte-2026.png" alt="Best Presenter Award, ICDTE 2026 certificate" />
             </div>
-            <div class="cert-info">
-              <span class="cert-date">December 3, 2026</span>
-              <h3 class="cert-title">AWS Academy Graduate — Cloud Architecting</h3>
-              <p class="cert-issuer">Amazon Web Services Academy</p>
+            <div class="exhibit-meta">
+              <div class="exhibit-head">
+                <h3 class="exhibit-title" id="exhibitTitle">Best Presenter Award, ICDTE 2026</h3>
+                <span class="exhibit-date num" id="exhibitDate">Oct 30 to Nov 1, 2026</span>
+              </div>
+              <p class="exhibit-issuer" id="exhibitIssuer">International Conference on Digital Technology in Education · Okayama, Japan</p>
+              <div class="exhibit-actions">
+                <button type="button" class="btn btn--primary" id="exhibitFullscreenBtn">Inspect Full-Screen</button>
+                <div class="exhibit-step-btns">
+                  <button type="button" class="rail-btn" id="certFanPrev" aria-label="Previous credential">Prev</button>
+                  <button type="button" class="rail-btn" id="certFanNext" aria-label="Next credential">Next</button>
+                </div>
+              </div>
             </div>
-          </article>
+          </div>
 
-          <!-- 3. AWS Generative AI Foundations -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View AWS Academy Graduate — Generative AI Foundations certificate"
-            data-category="aws ai"
-            data-title="AWS Academy Graduate — Generative AI Foundations"
-            data-issuer="Amazon Web Services (AWS) Academy · 12 Hours"
-            data-date="November 5, 2026"
-            data-img="assets/certificates/aws-genai-foundations.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/aws-genai-foundations.png" alt="AWS Generative AI Foundations certificate" loading="lazy" />
-              <span class="cert-badge">AWS · GenAI</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">November 5, 2026</span>
-              <h3 class="cert-title">AWS Academy Graduate — Generative AI Foundations</h3>
-              <p class="cert-issuer">Amazon Web Services Academy · 12 Hours</p>
-            </div>
-          </article>
+          <div class="cert-shelf" id="certGrid" aria-label="All 11 verified credentials">
+            <article class="cert-card is-selected" tabindex="0" aria-label="Select Best Presenter Award, ICDTE 2026 certificate" data-category="award" data-title="Best Presenter Award, ICDTE 2026" data-issuer="International Conference on Digital Technology in Education, Okayama, Japan" data-date="Oct 30 to Nov 1, 2026" data-img="assets/certificates/icdte-2026.png">
+              <div class="cert-thumb"><img src="assets/certificates/icdte-2026.png" alt="Best Presenter Award, ICDTE 2026 certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">Best Presenter, ICDTE 2026</h3>
+                <span class="cert-date num">Japan · 2026</span>
+              </div>
+            </article>
 
-          <!-- 4. IBM Cybersecurity Fundamentals -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View IBM SkillsBuild — Cybersecurity Fundamentals certificate"
-            data-category="ibm"
-            data-title="IBM SkillsBuild — Cybersecurity Fundamentals"
-            data-issuer="IBM SkillsBuild"
-            data-date="October 14, 2026"
-            data-img="assets/certificates/ibm-cybersecurity.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/ibm-cybersecurity.png" alt="IBM Cybersecurity Fundamentals certificate" loading="lazy" />
-              <span class="cert-badge">IBM Security</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">October 14, 2026</span>
-              <h3 class="cert-title">Cybersecurity Fundamentals</h3>
-              <p class="cert-issuer">IBM SkillsBuild</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select AWS Academy Cloud Architecting certificate" data-category="aws" data-title="AWS Academy Cloud Architecting" data-issuer="Amazon Web Services Academy, 60 Hours" data-date="December 3, 2026" data-img="assets/certificates/aws-cloud-architecting.png">
+              <div class="cert-thumb"><img src="assets/certificates/aws-cloud-architecting.png" alt="AWS Academy Cloud Architecting certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">AWS Cloud Architecting</h3>
+                <span class="cert-date num">AWS · 60 hrs</span>
+              </div>
+            </article>
 
-          <!-- 5. AWS Cloud Foundations -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View AWS Academy Graduate — Cloud Foundations certificate"
-            data-category="aws"
-            data-title="AWS Academy Graduate — Cloud Foundations"
-            data-issuer="Amazon Web Services (AWS) Academy · 20 Hours"
-            data-date="October 5, 2026"
-            data-img="assets/certificates/aws-cloud-foundations.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/aws-cloud-foundations.png" alt="AWS Cloud Foundations certificate" loading="lazy" />
-              <span class="cert-badge">AWS · 20 hrs</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">October 5, 2026</span>
-              <h3 class="cert-title">AWS Academy Graduate — Cloud Foundations</h3>
-              <p class="cert-issuer">Amazon Web Services Academy</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select AWS Generative AI Foundations certificate" data-category="aws ai" data-title="AWS Generative AI Foundations" data-issuer="Amazon Web Services Academy, 12 Hours" data-date="November 5, 2026" data-img="assets/certificates/aws-genai-foundations.png">
+              <div class="cert-thumb"><img src="assets/certificates/aws-genai-foundations.png" alt="AWS Generative AI Foundations certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">AWS GenAI Foundations</h3>
+                <span class="cert-date num">AWS · 12 hrs</span>
+              </div>
+            </article>
 
-          <!-- 6. Teknoy Edge 1 -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View Teknoy Edge 1 — Onboarding and Digital Readiness certificate"
-            data-category="academic"
-            data-title="Teknoy Edge 1 — Onboarding &amp; Digital Readiness"
-            data-issuer="Cebu Institute of Technology – University · 9 Hours"
-            data-date="September 22, 2026"
-            data-img="assets/certificates/cit-teknoy-edge-1.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/cit-teknoy-edge-1.png" alt="Teknoy Edge 1 certificate" loading="lazy" />
-              <span class="cert-badge">CIT–U</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">September 22, 2026</span>
-              <h3 class="cert-title">Teknoy Edge 1 — Onboarding &amp; Digital Readiness</h3>
-              <p class="cert-issuer">Cebu Institute of Technology – University</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select IBM Cybersecurity Fundamentals certificate" data-category="ibm" data-title="Cybersecurity Fundamentals" data-issuer="IBM SkillsBuild" data-date="October 14, 2026" data-img="assets/certificates/ibm-cybersecurity.png">
+              <div class="cert-thumb"><img src="assets/certificates/ibm-cybersecurity.png" alt="IBM Cybersecurity Fundamentals certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">Cybersecurity Fundamentals</h3>
+                <span class="cert-date num">IBM · 2026</span>
+              </div>
+            </article>
 
-          <!-- 7. IBM AI Fundamentals -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View IBM SkillsBuild — Artificial Intelligence Fundamentals certificate"
-            data-category="ibm ai"
-            data-title="IBM SkillsBuild — Artificial Intelligence Fundamentals"
-            data-issuer="IBM SkillsBuild"
-            data-date="August 3, 2026"
-            data-img="assets/certificates/ibm-ai-foundations.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/ibm-ai-foundations.png" alt="IBM Artificial Intelligence Fundamentals certificate" loading="lazy" />
-              <span class="cert-badge">IBM · AI</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">August 3, 2026</span>
-              <h3 class="cert-title">Artificial Intelligence Fundamentals</h3>
-              <p class="cert-issuer">IBM SkillsBuild</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select AWS Cloud Foundations certificate" data-category="aws" data-title="AWS Academy Cloud Foundations" data-issuer="Amazon Web Services Academy, 20 Hours" data-date="October 5, 2026" data-img="assets/certificates/aws-cloud-foundations.png">
+              <div class="cert-thumb"><img src="assets/certificates/aws-cloud-foundations.png" alt="AWS Cloud Foundations certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">AWS Cloud Foundations</h3>
+                <span class="cert-date num">AWS · 20 hrs</span>
+              </div>
+            </article>
 
-          <!-- 8. Cebu ICT Student Congress -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View Cebu ICT Student Congress 2026 certificate"
-            data-category="academic"
-            data-title="Cebu ICT Student Congress 2026 — Certificate of Participation"
-            data-issuer="PSITE Central Visayas · University of Cebu"
-            data-date="April 30, 2026"
-            data-img="assets/certificates/psite-cebu-ict-congress-2026.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/psite-cebu-ict-congress-2026.png" alt="Cebu ICT Student Congress 2026 certificate" loading="lazy" />
-              <span class="cert-badge">PSITE</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">April 30, 2026</span>
-              <h3 class="cert-title">Cebu ICT Student Congress 2026</h3>
-              <p class="cert-issuer">PSITE Central Visayas</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select Teknoy Edge 1 certificate" data-category="academic" data-title="Teknoy Edge 1, Digital Readiness" data-issuer="Cebu Institute of Technology University, 9 Hours" data-date="September 22, 2026" data-img="assets/certificates/cit-teknoy-edge-1.png">
+              <div class="cert-thumb"><img src="assets/certificates/cit-teknoy-edge-1.png" alt="Teknoy Edge 1 certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">Teknoy Edge 1</h3>
+                <span class="cert-date num">CIT-U · 2026</span>
+              </div>
+            </article>
 
-          <!-- 9. AI Ready ASEAN -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View AI Ready ASEAN certificate"
-            data-category="ai"
-            data-title="AI Ready ASEAN (12-Hour AI Learning Modules)"
-            data-issuer="ASEAN Foundation · Supported by Google.org"
-            data-date="November 26, 2025"
-            data-img="assets/certificates/ai-ready-asean.jpg"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/ai-ready-asean.jpg" alt="AI Ready ASEAN certificate" loading="lazy" />
-              <span class="cert-badge">ASEAN · Google.org</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">November 26, 2025</span>
-              <h3 class="cert-title">AI Ready ASEAN — 12-Hour AI Modules</h3>
-              <p class="cert-issuer">ASEAN Foundation &amp; Google.org</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select IBM Artificial Intelligence Fundamentals certificate" data-category="ibm ai" data-title="Artificial Intelligence Fundamentals" data-issuer="IBM SkillsBuild" data-date="August 3, 2026" data-img="assets/certificates/ibm-ai-foundations.png">
+              <div class="cert-thumb"><img src="assets/certificates/ibm-ai-foundations.png" alt="IBM Artificial Intelligence Fundamentals certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">AI Fundamentals</h3>
+                <span class="cert-date num">IBM · 2026</span>
+              </div>
+            </article>
 
-          <!-- 10. Kaggle Data Visualization -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View Kaggle Data Visualization certificate"
-            data-category="ai"
-            data-title="Data Visualization — Certificate of Completion"
-            data-issuer="Kaggle Learn"
-            data-date="October 15, 2025"
-            data-img="assets/certificates/kaggle-data-visualization.png"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/kaggle-data-visualization.png" alt="Kaggle Data Visualization certificate" loading="lazy" />
-              <span class="cert-badge">Kaggle</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">October 15, 2025</span>
-              <h3 class="cert-title">Data Visualization</h3>
-              <p class="cert-issuer">Kaggle Learn</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select Cebu ICT Student Congress 2026 certificate" data-category="academic" data-title="Cebu ICT Student Congress 2026" data-issuer="PSITE Central Visayas, University of Cebu" data-date="April 30, 2026" data-img="assets/certificates/psite-cebu-ict-congress-2026.png">
+              <div class="cert-thumb"><img src="assets/certificates/psite-cebu-ict-congress-2026.png" alt="Cebu ICT Student Congress 2026 certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">Cebu ICT Congress 2026</h3>
+                <span class="cert-date num">Cebu · 2026</span>
+              </div>
+            </article>
 
-          <!-- 11. Hour of Code -->
-          <article
-            class="glass-card cert-card"
-            tabindex="0"
-            role="button"
-            aria-label="View Hour of Code — AI for Oceans certificate"
-            data-category="ai"
-            data-title="Hour of Code — AI for Oceans"
-            data-issuer="Code.org"
-            data-date="Completed"
-            data-img="assets/certificates/hour-of-code.jpg"
-            data-spotlight
-            data-reveal="up"
-          >
-            <div class="cert-thumb">
-              <img src="assets/certificates/hour-of-code.jpg" alt="Hour of Code AI for Oceans certificate" loading="lazy" />
-              <span class="cert-badge">Code.org</span>
-              <div class="cert-view"><span>Inspect Credential ↗</span></div>
-            </div>
-            <div class="cert-info">
-              <span class="cert-date">Verified Completion</span>
-              <h3 class="cert-title">Hour of Code — AI for Oceans</h3>
-              <p class="cert-issuer">Code.org</p>
-            </div>
-          </article>
+            <article class="cert-card" tabindex="0" aria-label="Select AI Ready ASEAN certificate" data-category="ai" data-title="AI Ready ASEAN, 12-Hour Modules" data-issuer="ASEAN Foundation and Google.org" data-date="November 26, 2025" data-img="assets/certificates/ai-ready-asean.jpg">
+              <div class="cert-thumb"><img src="assets/certificates/ai-ready-asean.jpg" alt="AI Ready ASEAN certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">AI Ready ASEAN</h3>
+                <span class="cert-date num">Google.org · 2025</span>
+              </div>
+            </article>
+
+            <article class="cert-card" tabindex="0" aria-label="Select Kaggle Data Visualization certificate" data-category="ai" data-title="Data Visualization" data-issuer="Kaggle Learn" data-date="October 15, 2025" data-img="assets/certificates/kaggle-data-visualization.png">
+              <div class="cert-thumb"><img src="assets/certificates/kaggle-data-visualization.png" alt="Kaggle Data Visualization certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">Data Visualization</h3>
+                <span class="cert-date num">Kaggle · 2025</span>
+              </div>
+            </article>
+
+            <article class="cert-card" tabindex="0" aria-label="Select Hour of Code AI for Oceans certificate" data-category="ai" data-title="Hour of Code, AI for Oceans" data-issuer="Code.org" data-date="Verified completion" data-img="assets/certificates/hour-of-code.jpg">
+              <div class="cert-thumb"><img src="assets/certificates/hour-of-code.jpg" alt="Hour of Code AI for Oceans certificate" loading="lazy" /></div>
+              <div class="cert-info">
+                <h3 class="cert-title">Hour of Code, AI</h3>
+                <span class="cert-date num">Code.org</span>
+              </div>
+            </article>
+
+            <a href="assets/Erica-Dabalos-Resume.pdf" download="Erica-Dabalos-Resume.pdf" class="cert-card-cta" id="certResumeCta">
+              <span class="cert-cta-badge num">PDF</span>
+              <strong class="cert-cta-title">Download Full Resume</strong>
+              <span class="cert-cta-sub">Complete CV &amp; verified credentials</span>
+            </a>
+          </div>
         </div>
 
         <div class="cert-empty" id="certEmpty" hidden>
-          <p>No certificates match your current filter. Try clearing the search box.</p>
+          <p>No certificates match your current filter.</p>
+          <button type="button" class="btn btn--quiet" id="certResetBtn">Reset filters</button>
         </div>
       </div>
     </section>
 
-    <!-- 06 · INTERACTIVE TECHNICAL TOOLKIT -->
-    <section class="section section-alt" id="skills">
+    <!-- CHAPTER 05 · CONNECT (Journey Milestones + Interactive Contact Composer) -->
+    <section class="section section--tinted" id="journey">
       <div class="container">
-        <div class="section-head" data-reveal="up">
-          <span class="section-tag">06 — TECHNICAL ARSENAL</span>
-          <h2 class="section-title">Skills, Platforms &amp; <span class="text-royal">Tooling.</span></h2>
-          <p class="section-sub">Click or hover any skill chip below to inspect how I apply it across my live projects and QA workflows.</p>
+        <div class="section-head">
+          <h2 class="section-title">Academic and engineering journey</h2>
+          <p class="section-sub">Key recognitions, cloud certifications, and full-stack releases.</p>
         </div>
 
-        <!-- Interactive Skill Explorer Bar -->
-        <div class="glass-card skill-inspector" id="skillInspector" data-spotlight data-reveal="up">
-          <div class="skill-inspector-left">
-            <span class="skill-inspector-tag" id="skillInspectCat">QA &amp; TEST MANAGEMENT</span>
-            <h3 class="skill-inspector-name" id="skillInspectName">Jira &amp; Tesmo</h3>
-            <p class="skill-inspector-desc" id="skillInspectDesc">
-              Structured test case authoring, sprint defect tracking, severity triage, and regression verification across web &amp; mobile releases.
-            </p>
+        <!-- Interactive Milestone Track + Active Milestone Stage -->
+        <div class="journey-stage" id="timeline">
+          <div class="timeline-line" hidden aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
           </div>
-          <div class="skill-inspector-right">
-            <span class="skill-inspector-label">Applied In</span>
-            <div class="skill-inspector-projects" id="skillInspectProjects">
-              <a href="#projects" class="inspector-pill">Elementopia</a>
-              <a href="#projects" class="inspector-pill">Trackademia</a>
-              <a href="#projects" class="inspector-pill">TekNotes</a>
-            </div>
+
+          <div class="journey-track" role="tablist" aria-label="Engineering milestones">
+            <button type="button" class="journey-node is-active" role="tab" aria-selected="true"
+              data-j-date="Oct 30 to Nov 1, 2026" data-j-loc="Okayama, Japan" data-j-tag="International Award"
+              data-j-title="Best Presenter Award, ICDTE 2026"
+              data-j-text="Presented capstone research internationally in Okayama, earning Best Presenter recognition for system design clarity, gamified learning architecture, and educational impact.">
+              <span class="j-year num">Nov 2026</span>
+              <span class="j-label">ICDTE Japan</span>
+            </button>
+
+            <button type="button" class="journey-node" role="tab" aria-selected="false"
+              data-j-date="Oct to Dec 2026" data-j-loc="Amazon Web Services" data-j-tag="92+ Training Hours"
+              data-j-title="AWS Academy Cloud Architecting &amp; GenAI"
+              data-j-text="Completed 92+ cumulative hours of AWS Academy training across Cloud Architecting (60 hrs), Cloud Foundations (20 hrs), and Generative AI Foundations (12 hrs).">
+              <span class="j-year num">Dec 2026</span>
+              <span class="j-label">AWS Academy</span>
+            </button>
+
+            <button type="button" class="journey-node" role="tab" aria-selected="false"
+              data-j-date="Jan 2026 to Present" data-j-loc="CIT-University" data-j-tag="Capstone Lead"
+              data-j-title="Elementopia, UI/UX &amp; Lead Documentation"
+              data-j-text="Architected the gamified student interface in Figma &amp; React and led end-to-end SRS specifications, traceability matrices, and research manuscripts.">
+              <span class="j-year num">Jan 2026</span>
+              <span class="j-label">Elementopia</span>
+            </button>
+
+            <button type="button" class="journey-node" role="tab" aria-selected="false"
+              data-j-date="Aug to Oct 2026" data-j-loc="IBM SkillsBuild" data-j-tag="Security &amp; AI"
+              data-j-title="IBM Cybersecurity &amp; AI Fundamentals"
+              data-j-text="Earned verified IBM SkillsBuild credentials covering threat mitigation, security principles, and artificial intelligence system fundamentals.">
+              <span class="j-year num">Oct 2026</span>
+              <span class="j-label">IBM SkillsBuild</span>
+            </button>
+
+            <button type="button" class="journey-node" role="tab" aria-selected="false"
+              data-j-date="Jan to Dec 2025" data-j-loc="Web &amp; Android" data-j-tag="3 Shipped Apps"
+              data-j-title="Shipped Trackademia, TekNotes &amp; Academeet"
+              data-j-text="Engineered and deployed three full-stack platforms spanning React, Spring Boot, Django, PostgreSQL, MySQL, and native Kotlin Android.">
+              <span class="j-year num">2025</span>
+              <span class="j-label">3 Live Apps</span>
+            </button>
           </div>
-        </div>
 
-        <div class="skills-layout">
-          <article class="glass-card skill-panel" data-spotlight data-reveal="up" data-delay="0">
-            <div class="skill-panel-head">
-              <span class="skill-panel-num">01</span>
-              <h3 class="skill-panel-title">Programming Languages</h3>
+          <article class="journey-feature" id="journeyFeature">
+            <div class="journey-feature-meta">
+              <span class="status-pill" id="jTag">International Award</span>
+              <span class="journey-date num" id="jDate">Oct 30 to Nov 1, 2026</span>
+              <span class="journey-loc num" id="jLoc">Okayama, Japan</span>
             </div>
-            <div class="chips" id="skillChipsLang">
-              <button type="button" class="chip is-interactive" data-skill="Java" data-cat="BACKEND LANGUAGE" data-desc="Object-oriented REST service engineering with Spring Boot, JPA entities, and data validation." data-used="Elementopia,Trackademia,TekNotes">Java</button>
-              <button type="button" class="chip is-interactive" data-skill="Kotlin" data-cat="MOBILE LANGUAGE" data-desc="Native Android client development in Android Studio with REST API integration and clean mobile UI flows." data-used="Trackademia">Kotlin</button>
-              <button type="button" class="chip is-interactive" data-skill="JavaScript (ES6+)" data-cat="FRONTEND LANGUAGE" data-desc="Interactive component logic, asynchronous API state handling, and responsive browser interfaces." data-used="Elementopia,Trackademia,TekNotes">JavaScript (ES6+)</button>
-              <button type="button" class="chip is-interactive" data-skill="Python" data-cat="BACKEND &amp; DATA" data-desc="Django web application backends, faculty queue workflows, and Kaggle data visualization." data-used="Academeet,Kaggle Data Viz">Python</button>
-              <button type="button" class="chip is-interactive" data-skill="SQL" data-cat="DATABASE QUERYING" data-desc="Relational schema design, joins, and data integrity verification across PostgreSQL and MySQL." data-used="Elementopia,Trackademia,TekNotes,Academeet">SQL</button>
-              <button type="button" class="chip is-interactive" data-skill="HTML5 &amp; CSS3" data-cat="WEB STANDARDS" data-desc="Semantic accessible markup, responsive grid architectures, glassmorphism, and motion design." data-used="Elementopia,Academeet,Portfolio">HTML5 &amp; CSS3</button>
-              <button type="button" class="chip is-interactive" data-skill="PHP" data-cat="SERVER SCRIPTING" data-desc="Dynamic server-rendered web modules and database-driven academic coursework." data-used="CIT–U Coursework">PHP</button>
-              <button type="button" class="chip is-interactive" data-skill="C" data-cat="SYSTEMS FOUNDATION" data-desc="Algorithmic problem solving, memory fundamentals, and data structures implementation." data-used="Data Structures &amp; Algorithms">C</button>
-            </div>
-          </article>
-
-          <article class="glass-card skill-panel" data-spotlight data-reveal="up" data-delay="100">
-            <div class="skill-panel-head">
-              <span class="skill-panel-num">02</span>
-              <h3 class="skill-panel-title">Frameworks, QA &amp; Cloud Tools</h3>
-            </div>
-            <div class="chips">
-              <button type="button" class="chip chip--accent is-interactive is-selected" data-skill="Jira &amp; Tesmo" data-cat="QA &amp; TEST MANAGEMENT" data-desc="Structured test case authoring, sprint defect tracking, severity triage, and regression verification across web &amp; mobile releases." data-used="Elementopia,Trackademia,TekNotes">Jira &amp; Tesmo</button>
-              <button type="button" class="chip chip--accent is-interactive" data-skill="Figma" data-cat="UI/UX PROTOTYPING" data-desc="High-fidelity interface systems, interactive wireframes, and student-tested gamified learning layouts." data-used="Elementopia,Trackademia,Academeet">Figma</button>
-              <button type="button" class="chip is-interactive" data-skill="React" data-cat="FRONTEND FRAMEWORK" data-desc="Component-driven single-page applications with React Router, protected dashboards, and REST hooks." data-used="Elementopia,Trackademia,TekNotes">React</button>
-              <button type="button" class="chip is-interactive" data-skill="Spring Boot" data-cat="BACKEND FRAMEWORK" data-desc="Production Java REST APIs, authentication endpoints, Maven builds, and relational ORM persistence." data-used="Elementopia,Trackademia,TekNotes">Spring Boot</button>
-              <button type="button" class="chip is-interactive" data-skill="Django" data-cat="PYTHON WEB FRAMEWORK" data-desc="Full-stack MVT architecture powering real-time faculty schedule tracking and consultation queues." data-used="Academeet">Django</button>
-              <button type="button" class="chip is-interactive" data-skill="Android Studio" data-cat="MOBILE IDE" data-desc="Building, debugging, and emulator-testing native Kotlin Android productivity apps." data-used="Trackademia">Android Studio</button>
-              <button type="button" class="chip is-interactive" data-skill="Supabase &amp; PostgreSQL" data-cat="CLOUD DATABASE" data-desc="Managed PostgreSQL schemas, cloud persistence, and realtime backend integration." data-used="Elementopia,Trackademia,Academeet">Supabase &amp; PostgreSQL</button>
-              <button type="button" class="chip is-interactive" data-skill="MySQL &amp; Firebase" data-cat="DATA &amp; CLOUD" data-desc="Structured relational storage for peer-learning repositories and cloud app services." data-used="TekNotes">MySQL &amp; Firebase</button>
-              <button type="button" class="chip is-interactive" data-skill="AWS Cloud &amp; GenAI" data-cat="CLOUD ARCHITECTURE" data-desc="92+ hours of AWS Academy training across Cloud Architecting, Cloud Foundations, and Generative AI." data-used="3 AWS Certificates">AWS Cloud &amp; GenAI</button>
-              <button type="button" class="chip is-interactive" data-skill="GitHub, Maven &amp; Render" data-cat="DEVOPS &amp; CI/CD" data-desc="Collaborative Git branching, Maven build lifecycles, and cloud staging deployments." data-used="All 4 Projects">GitHub, Maven &amp; Render</button>
-              <button type="button" class="chip is-interactive" data-skill="ServiceNow, Word &amp; Excel" data-cat="OPERATIONS &amp; DOCS" data-desc="IT service workflows, test matrix spreadsheets, and formal SRS documentation packages." data-used="Elementopia,CIT–U">ServiceNow, Word &amp; Excel</button>
-            </div>
-          </article>
-
-          <article class="glass-card skill-panel" data-spotlight data-reveal="up" data-delay="200">
-            <div class="skill-panel-head">
-              <span class="skill-panel-num">03</span>
-              <h3 class="skill-panel-title">Professional Strengths</h3>
-            </div>
-            <div class="chips">
-              <button type="button" class="chip chip--accent is-interactive" data-skill="Quality Mindset" data-cat="CORE STRENGTH" data-desc="Proactive edge-case discovery, empathy for end users, and refusal to let subtle UX bugs slip into production." data-used="All Deliverables">Quality Mindset</button>
-              <button type="button" class="chip chip--accent is-interactive" data-skill="System Documentation" data-cat="CORE STRENGTH" data-desc="Authoring crystal-clear SRS specs, traceability tables, and user guides that align devs and stakeholders." data-used="Elementopia (Lead)">System Documentation</button>
-              <button type="button" class="chip chip--accent is-interactive" data-skill="Research Presentation" data-cat="INTERNATIONAL RECOGNITION" data-desc="Communicating technical research clearly on an international stage—Best Presenter at ICDTE 2026 in Japan." data-used="ICDTE 2026 Japan">Research Presentation</button>
-              <button type="button" class="chip is-interactive" data-skill="Team Collaboration" data-cat="AGILE WORKFLOW" data-desc="Cross-functional coordination across UI/UX, frontend, backend, and QA roles." data-used="Elementopia,TekNotes,Academeet">Team Collaboration</button>
-              <button type="button" class="chip is-interactive" data-skill="Time Management &amp; Adaptability" data-cat="EXECUTION" data-desc="Balancing capstone research, solo multi-platform engineering, and 11+ industry certifications." data-used="CIT–U BSIT">Time Management &amp; Adaptability</button>
-            </div>
+            <h3 class="journey-feature-title" id="jTitle">Best Presenter Award, ICDTE 2026</h3>
+            <p class="journey-feature-text" id="jText">Presented capstone research internationally in Okayama, earning Best Presenter recognition for system design clarity, gamified learning architecture, and educational impact.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <!-- 07 · INTERACTIVE CONTACT -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="glass-card contact-card" data-spotlight data-reveal="scale">
-          <div class="contact-glow" aria-hidden="true"></div>
+        <!-- Contact Composer Bento -->
+        <div class="contact-layout" id="contact">
+          <div class="contact-left" data-spotlight data-reveal>
+            <h2 class="section-title">Ready for your quality and UX team.</h2>
+            <p class="section-sub">Pick a topic to generate a tailored email draft, or reach out directly.</p>
 
-          <div class="contact-left">
-            <span class="section-tag">07 — LET’S COLLABORATE</span>
-            <h2 class="contact-title">Ready to elevate your <span class="text-royal">Quality &amp; UX</span> team.</h2>
-            <p class="contact-desc">
-              Pick a topic below to generate an instant tailored inquiry—or reach out directly via email, phone, or LinkedIn.
-            </p>
-
-            <!-- Interactive Quick-Message Composer -->
             <div class="quick-composer">
-              <span class="composer-label">Select Inquiry Topic</span>
-              <div class="composer-topics" role="radiogroup" aria-label="Inquiry topic">
-                <button type="button" class="topic-chip is-active" data-topic="qa">QA Internship</button>
-                <button type="button" class="topic-chip" data-topic="uiux">UI/UX &amp; Design</button>
-                <button type="button" class="topic-chip" data-topic="collab">Project Collaboration</button>
+              <div class="composer-topics" role="group" aria-label="Inquiry topic">
+                <button type="button" class="topic-chip is-active" aria-pressed="true" data-topic="qa">QA Internship</button>
+                <button type="button" class="topic-chip" aria-pressed="false" data-topic="uiux">UI/UX Design</button>
+                <button type="button" class="topic-chip" aria-pressed="false" data-topic="collab">Collaboration</button>
               </div>
-              <div class="composer-preview" id="composerPreview">
-                Hi Erica, we reviewed your portfolio and would love to discuss a Quality Assurance Internship opportunity with our team.
+              <div class="composer-draft">
+                <div class="draft-row"><span class="draft-key">To</span><span class="draft-val num">dabaloserica02@gmail.com</span></div>
+                <div class="draft-row"><span class="draft-key">Subject</span><span class="draft-val" id="composerSubject">QA Internship Opportunity - Erica Dabalos</span></div>
+                <p class="composer-preview" id="composerPreview">
+                  Hi Erica, we reviewed your portfolio and would love to discuss a Quality Assurance Internship opportunity with our team.
+                </p>
               </div>
             </div>
 
             <div class="contact-cta-row">
-              <a href="mailto:dabaloserica02@gmail.com?subject=QA%20Internship%20Opportunity%20%E2%80%94%20Erica%20Dabalos" class="btn btn-primary magnetic" id="composerSendBtn">
-                <span>Launch Email Draft</span>
-                <span aria-hidden="true">↗</span>
-              </a>
-              <button class="btn btn-glass magnetic" type="button" data-copy="dabaloserica02@gmail.com">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span>Copy Email</span>
-              </button>
+              <a href="mailto:dabaloserica02@gmail.com?subject=QA%20Internship%20Opportunity%20%E2%80%94%20Erica%20Dabalos" class="btn btn--primary" id="composerSendBtn" data-magnetic>Launch Email Draft</a>
+              <button class="btn btn--quiet" type="button" data-copy="dabaloserica02@gmail.com">Copy Email</button>
             </div>
           </div>
 
-          <div class="contact-list">
-            <a href="mailto:dabaloserica02@gmail.com" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">✉</span>
-              <div>
-                <span class="contact-label">Direct Email</span>
+          <div class="contact-bento">
+            <a href="mailto:dabaloserica02@gmail.com" class="contact-item" data-spotlight>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>
+              </span>
+              <span class="contact-body">
+                <span class="contact-label">Direct email</span>
                 <span class="contact-val">dabaloserica02@gmail.com</span>
-              </div>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
+              </span>
             </a>
 
-            <a href="tel:+639996645305" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">☎</span>
-              <div>
-                <span class="contact-label">Mobile Phone</span>
-                <span class="contact-val">+63 (999) 664-5305</span>
-              </div>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
+            <a href="tel:+639996645305" class="contact-item" data-spotlight>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </span>
+              <span class="contact-body">
+                <span class="contact-label">Mobile phone</span>
+                <span class="contact-val num">+63 (999) 664-5305</span>
+              </span>
             </a>
 
-            <a href="https://github.com/ericadabalos" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">⌘</span>
-              <div>
+            <a href="https://github.com/ericadabalos" target="_blank" rel="noopener noreferrer" class="contact-item" data-spotlight>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+              </span>
+              <span class="contact-body">
                 <span class="contact-label">GitHub</span>
                 <span class="contact-val">github.com/ericadabalos</span>
-              </div>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
+              </span>
             </a>
 
-            <a href="https://www.linkedin.com/in/erica-dabalos-ab178a40b/" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="contact-icon" aria-hidden="true">in</span>
-              <div>
+            <a href="https://www.linkedin.com/in/erica-dabalos-ab178a40b/" target="_blank" rel="noopener noreferrer" class="contact-item" data-spotlight>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </span>
+              <span class="contact-body">
                 <span class="contact-label">LinkedIn</span>
                 <span class="contact-val">linkedin.com/in/erica-dabalos-ab178a40b</span>
-              </div>
-              <span class="contact-arrow" aria-hidden="true">↗</span>
+              </span>
             </a>
           </div>
         </div>
@@ -1309,75 +941,67 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- FOOTER (With bottom dock clearance) -->
   <footer class="footer">
     <div class="container">
+      <div class="footer-top">
+        <p class="footer-mast">Erica Yanong Dabalos</p>
+        <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">Back to top</button>
+      </div>
       <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Erica Yanong Dabalos. All rights reserved.</span>
+        <span><span id="year">2026</span>, Cebu, Philippines</span>
+        <div class="footer-links">
+          <a href="#projects" class="text-link">Projects</a>
+          <a href="#certificates" class="text-link">Certificates</a>
+          <a href="assets/Erica-Dabalos-Resume.pdf" download="Erica-Dabalos-Resume.pdf" class="text-link">Resume PDF</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Back To Top Button -->
-  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <polyline points="18 15 12 9 6 15"></polyline>
-    </svg>
-  </button>
-
-  <!-- Toast Notification (Reserved strictly for Clipboard Copy feedback) -->
+  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
 
-  <!-- Interactive Project Case-Study & QA Modal -->
+  <!-- Case-Study & QA Modal -->
   <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="caseTitle">
     <div class="case-backdrop" data-case-close></div>
     <div class="case-dialog">
       <div class="case-header">
         <div>
-          <span class="case-kicker" id="caseRole">Capstone Project</span>
           <h3 class="case-title" id="caseTitle">Elementopia</h3>
+          <span class="case-kicker" id="caseRole">Capstone Project</span>
         </div>
-        <button class="lb-btn" id="caseClose" type="button" aria-label="Close case study">✕</button>
+        <button class="lb-btn" id="caseClose" type="button" aria-label="Close case study">Close</button>
       </div>
 
       <div class="case-tabs" role="tablist" aria-label="Case study sections">
-        <button type="button" class="case-tab is-active" data-case-tab="overview">Overview &amp; Impact</button>
-        <button type="button" class="case-tab" data-case-tab="qa">QA &amp; UX Verification</button>
-        <button type="button" class="case-tab" data-case-tab="arch">Architecture</button>
+        <button type="button" class="case-tab is-active" role="tab" aria-selected="true" data-case-tab="overview">Overview</button>
+        <button type="button" class="case-tab" role="tab" aria-selected="false" data-case-tab="qa">QA &amp; UX</button>
+        <button type="button" class="case-tab" role="tab" aria-selected="false" data-case-tab="arch">Architecture</button>
       </div>
 
       <div class="case-body" id="caseBody"></div>
 
       <div class="case-footer">
-        <a href="https://elementopia-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="caseLiveLink">
-          <span>Open Live Deployment</span>
-          <span aria-hidden="true">↗</span>
-        </a>
-        <a href="https://github.com/igoirshiy/Elementopia-Main" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="caseRepoLink">
-          <span>Inspect GitHub Repo</span>
-          <span aria-hidden="true">↗</span>
-        </a>
+        <a href="https://elementopia-frontend.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="caseLiveLink">Open Live App</a>
+        <a href="https://github.com/igoirshiy/Elementopia-Main" target="_blank" rel="noopener noreferrer" class="btn btn--quiet" id="caseRepoLink">Inspect Repo</a>
       </div>
     </div>
   </div>
 
-  <!-- Interactive Quick-Explore Command Palette (Ctrl + K) -->
+  <!-- Quick-Explore Command Palette (Ctrl + K) -->
   <div class="cmd-modal" id="cmdModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Quick Explore Command Menu">
     <div class="cmd-backdrop" data-cmd-close></div>
     <div class="cmd-dialog">
       <div class="cmd-search-bar">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
-        <input type="search" id="cmdInput" class="cmd-input" placeholder="Type a command, project, or section..." aria-label="Filter quick actions" />
-        <button type="button" class="cmd-esc" data-cmd-close>ESC</button>
+        <input type="search" id="cmdInput" class="cmd-input" placeholder="Search a section, theme, lens, or project" aria-label="Filter quick actions" />
+        <button type="button" class="cmd-esc" data-cmd-close>Close</button>
       </div>
       <div class="cmd-list" id="cmdList">
-        <button type="button" class="cmd-item" data-cmd-nav="#projects"><span>Jump to Selected Projects</span><small>Section 03</small></button>
-        <button type="button" class="cmd-item" data-cmd-nav="#certificates"><span>Browse All 11 Certificates &amp; ICDTE Award</span><small>Section 05</small></button>
-        <button type="button" class="cmd-item" data-cmd-nav="#skills"><span>Open Interactive Skill Explorer</span><small>Section 06</small></button>
-        <button type="button" class="cmd-item" data-cmd-action="aura"><span>Switch Portrait Lighting Color</span><small>Hero</small></button>
+        <button type="button" class="cmd-item" data-cmd-nav="#projects"><span>Jump to Selected Projects</span><small>Work</small></button>
+        <button type="button" class="cmd-item" data-cmd-nav="#certificates"><span>Browse 11 Certificates &amp; ICDTE Award</span><small>Credentials</small></button>
+        <button type="button" class="cmd-item" data-cmd-nav="#skills"><span>Open Interactive Skill Workbench</span><small>Craft</small></button>
+        <button type="button" class="cmd-item" data-cmd-action="aura"><span>Switch Theme World (Press T)</span><small>Theme</small></button>
         <button type="button" class="cmd-item" data-cmd-action="copy-email"><span>Copy Erica’s Email Address</span><small>dabaloserica02@gmail.com</small></button>
         <button type="button" class="cmd-item" data-cmd-url="assets/Erica-Dabalos-Resume.pdf"><span>Download Resume (PDF)</span><small>CV</small></button>
         <button type="button" class="cmd-item" data-cmd-url="https://elementopia-frontend.vercel.app/"><span>Launch Elementopia Live App</span><small>Vercel</small></button>
@@ -1393,11 +1017,11 @@
     <div class="lightbox-backdrop" data-lb-close></div>
     <div class="lightbox-dialog">
       <div class="lightbox-bar">
-        <span class="lightbox-counter" id="lbCounter">1 / 11</span>
+        <span class="lightbox-counter num" id="lbCounter">1 / 11</span>
         <div class="lightbox-controls">
-          <button class="lb-btn" id="lbPrev" type="button" aria-label="Previous certificate">←</button>
-          <button class="lb-btn" id="lbNext" type="button" aria-label="Next certificate">→</button>
-          <button class="lb-btn lb-btn--close" id="lbClose" type="button" aria-label="Close preview">✕</button>
+          <button class="lb-btn" id="lbPrev" type="button" aria-label="Previous certificate">Prev</button>
+          <button class="lb-btn" id="lbNext" type="button" aria-label="Next certificate">Next</button>
+          <button class="lb-btn" id="lbClose" type="button" aria-label="Close preview">Close</button>
         </div>
       </div>
 
@@ -1407,7 +1031,7 @@
 
       <div class="lightbox-caption">
         <h3 id="lbTitle">Certificate Title</h3>
-        <p id="lbMeta">Issuer · Date</p>
+        <p id="lbMeta">Issuer, Date</p>
       </div>
     </div>
   </div>

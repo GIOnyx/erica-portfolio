@@ -1,0 +1,201 @@
+:root {
+  color-scheme: dark;
+
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.95rem;
+  --text-display-s: clamp(2rem, 3.2vw + 0.5rem, 3.1rem);
+  --text-display: clamp(2.85rem, 5.2vw, 5rem);
+  --text-section: clamp(2rem, 3vw, 3.1rem);
+  --text-title: clamp(1.25rem, 0.8vw + 1rem, 1.55rem);
+  --text-lead: clamp(1.125rem, 0.4vw + 1rem, 1.3rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 140ms;
+  --dur-short: 240ms;
+  --dur-long: 420ms;
+
+  --container: 1280px;
+  --gutter: 40px;
+  --gap-columns: 24px;
+  --section-gap: 96px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-dock: 350;
+  --z-modal: 450;
+  --z-toast: 550;
+  --z-tooltip: 600;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-card: 20px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --tracking-display: -0.03em;
+
+  /* Dual-Tone Swatch Preview Tokens (Paper + Accent) */
+  --swatch-ember-bg: #0b0d12;
+  --swatch-ember-fg: #ff6b4a;
+  --swatch-parchment-bg: #f3eee5;
+  --swatch-parchment-fg: #c43421;
+  --swatch-matcha-bg: #060806;
+  --swatch-matcha-fg: #22c55e;
+  --swatch-cobalt-bg: #edf2fa;
+  --swatch-cobalt-fg: #2347e6;
+
+  /* Theme 1 (Default): Ember — Obsidian Dark + Vermilion Ember */
+  --color-paper: #0b0d12;
+  --color-surface: #141822;
+  --color-surface-2: #1c2230;
+  --hero-split-bg: #1e2536;
+  --hero-split-dots: rgba(255, 255, 255, 0.18);
+  --logo-bg: #0b0d12;
+  --logo-dot: rgba(245, 242, 235, 0.24);
+  --logo-e: #f5f2eb;
+  --logo-d: #ff6b4a;
+  --color-ink: #f5f2eb;
+  --color-ink-2: #c5cad6;
+  --color-muted: #949db0;
+  --color-rule: rgba(255, 255, 255, 0.09);
+  --color-rule-strong: rgba(255, 255, 255, 0.2);
+  --color-accent: #ff6b4a;
+  --color-accent-hover: #ff8366;
+  --color-accent-ink: #0b0d12;
+  --color-accent-soft: rgba(255, 107, 74, 0.14);
+  --color-qa-pass: #34d399;
+  --color-qa-bg: rgba(52, 211, 153, 0.12);
+  --color-lens-tint: #7aa2ff;
+  --color-lens-bg: rgba(122, 162, 255, 0.13);
+  --color-focus: #ff8a6e;
+  --theme-glow-1: rgba(255, 107, 74, 0.16);
+  --theme-glow-2: rgba(99, 102, 241, 0.13);
+  --rim-light: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  --shadow-card: 0 14px 36px -12px rgba(0, 0, 0, 0.55);
+  --shadow-dock: 0 16px 42px -10px rgba(0, 0, 0, 0.65);
+  --color-backdrop: rgba(5, 7, 11, 0.76);
+  --color-dock-bg: rgba(20, 24, 34, 0.84);
+}
+
+/* Theme 2: Parchment — Warm Editorial Light + Studio Crimson */
+[data-accent="parchment"] {
+  color-scheme: light;
+  --color-paper: #f3eee5;
+  --color-surface: #fffdf8;
+  --color-surface-2: #eae2d3;
+  --hero-split-bg: #171411;
+  --hero-split-dots: rgba(255, 253, 248, 0.16);
+  --logo-bg: #171411;
+  --logo-dot: rgba(255, 253, 248, 0.22);
+  --logo-e: #fffdf8;
+  --logo-d: #c43421;
+  --color-ink: #171411;
+  --color-ink-2: #423c35;
+  --color-muted: #5f574e;
+  --color-rule: rgba(23, 20, 17, 0.12);
+  --color-rule-strong: rgba(23, 20, 17, 0.26);
+  --color-accent: #c43421;
+  --color-accent-hover: #a32818;
+  --color-accent-ink: #fffdf8;
+  --color-accent-soft: rgba(196, 52, 33, 0.11);
+  --color-qa-pass: #157347;
+  --color-qa-bg: rgba(21, 115, 71, 0.11);
+  --color-lens-tint: #9e3b24;
+  --color-lens-bg: rgba(158, 59, 36, 0.1);
+  --color-focus: #c43421;
+  --theme-glow-1: rgba(196, 52, 33, 0.1);
+  --theme-glow-2: rgba(217, 155, 67, 0.13);
+  --rim-light: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --shadow-card: 0 12px 30px -14px rgba(23, 20, 17, 0.14);
+  --shadow-dock: 0 14px 36px -10px rgba(23, 20, 17, 0.18);
+  --color-backdrop: rgba(23, 20, 17, 0.56);
+  --color-dock-bg: rgba(255, 253, 248, 0.88);
+}
+
+/* Theme 3: Matcha — True Black + Vibrant Green */
+[data-accent="matcha"] {
+  color-scheme: dark;
+  --color-paper: #060806;
+  --color-surface: #0e130f;
+  --color-surface-2: #161e17;
+  --hero-split-bg: #122416;
+  --hero-split-dots: rgba(34, 197, 94, 0.24);
+  --logo-bg: #060806;
+  --logo-dot: rgba(34, 197, 94, 0.28);
+  --logo-e: #f0f7f1;
+  --logo-d: #22c55e;
+  --color-ink: #f0f7f1;
+  --color-ink-2: #b9ccb9;
+  --color-muted: #849c86;
+  --color-rule: rgba(240, 247, 241, 0.1);
+  --color-rule-strong: rgba(240, 247, 241, 0.22);
+  --color-accent: #22c55e;
+  --color-accent-hover: #4ade80;
+  --color-accent-ink: #041006;
+  --color-accent-soft: rgba(34, 197, 94, 0.15);
+  --color-qa-pass: #4ade80;
+  --color-qa-bg: rgba(34, 197, 94, 0.14);
+  --color-lens-tint: #4ade80;
+  --color-lens-bg: rgba(34, 197, 94, 0.13);
+  --color-focus: #4ade80;
+  --theme-glow-1: rgba(34, 197, 94, 0.16);
+  --theme-glow-2: rgba(22, 163, 74, 0.12);
+  --rim-light: inset 0 1px 0 rgba(240, 247, 241, 0.09);
+  --shadow-card: 0 14px 36px -12px rgba(0, 0, 0, 0.65);
+  --shadow-dock: 0 16px 42px -10px rgba(0, 0, 0, 0.75);
+  --color-backdrop: rgba(2, 5, 2, 0.8);
+  --color-dock-bg: rgba(14, 19, 15, 0.88);
+}
+
+/* Theme 4: Cobalt — Swiss Gallery Light + Klein Blue */
+[data-accent="cobalt"] {
+  color-scheme: light;
+  --color-paper: #edf2fa;
+  --color-surface: #fdfeff;
+  --color-surface-2: #dfe8f6;
+  --hero-split-bg: #0e162b;
+  --hero-split-dots: rgba(253, 254, 255, 0.18);
+  --logo-bg: #0e162b;
+  --logo-dot: rgba(253, 254, 255, 0.24);
+  --logo-e: #fdfeff;
+  --logo-d: #60a5fa;
+  --color-ink: #0e162b;
+  --color-ink-2: #364463;
+  --color-muted: #52607d;
+  --color-rule: rgba(14, 22, 43, 0.11);
+  --color-rule-strong: rgba(14, 22, 43, 0.24);
+  --color-accent: #2347e6;
+  --color-accent-hover: #1a38c4;
+  --color-accent-ink: #fdfeff;
+  --color-accent-soft: rgba(35, 71, 230, 0.11);
+  --color-qa-pass: #157a54;
+  --color-qa-bg: rgba(21, 122, 84, 0.11);
+  --color-lens-tint: #b86f00;
+  --color-lens-bg: rgba(229, 149, 0, 0.13);
+  --color-focus: #2347e6;
+  --theme-glow-1: rgba(35, 71, 230, 0.11);
+  --theme-glow-2: rgba(229, 149, 0, 0.1);
+  --rim-light: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --shadow-card: 0 12px 30px -14px rgba(14, 22, 43, 0.14);
+  --shadow-dock: 0 14px 36px -10px rgba(14, 22, 43, 0.18);
+  --color-backdrop: rgba(14, 22, 43, 0.56);
+  --color-dock-bg: rgba(253, 254, 255, 0.88);
+}

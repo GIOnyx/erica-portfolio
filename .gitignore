@@ -1,4 +1,6 @@
 .vercel
 .env*
 _backup-v1
+.hallmark/
+.agents/
 
